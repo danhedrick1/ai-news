@@ -2,13 +2,13 @@
 
 # theba.sh weekly - Nov 23 - Nov 29, 2026
 
-*7 daily digests · 155 distinct stories after dedupe*
+*7 daily digests · 156 distinct stories after dedupe*
 
 ---
 
 ## Week in One Screen
 
-This recap indexes Nov 23 through Nov 29, 2026. 7 daily issues contributed 266 headlines and quick hits. After deduplication, 155 distinct stories remain, grouped by topic below. The writeups live on the linked daily issues; this page is the map.
+This recap indexes Nov 23 through Nov 29, 2026. 7 daily issues contributed 266 headlines and quick hits. After deduplication, 156 distinct stories remain, grouped by topic below. The writeups live on the linked daily issues; this page is the map.
 
 ## Biggest Shifts
 
@@ -59,7 +59,7 @@ Grouped from 2 daily issues.
 - **[mlflow/mlflow: The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all](https://github.com/mlflow/mlflow)** — [Monday](https://theba.sh/2026-11-23) · also Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday
 - **[Lightning-AI/pytorch-lightning: Pretrain, finetune ANY AI model of ANY size on 1 or 10,000+ GPUs with zero code…** — [Monday](https://theba.sh/2026-11-23) · also Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday
 - **[lutzroeder/netron: Visualizer for neural network, deep learning and machine learning models](https://github.com/lutzroeder/netron)** — [Monday](https://theba.sh/2026-11-23) · also Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday
-- **[Launch HN: Cyberdesk (YC S25) – Automate Windows legacy desktop apps](https://news.ycombinator.com/item?id=44901528)** — [Monday](https://theba.sh/2026-11-23) · also Saturday
+- **[Launch HN: Cyberdesk (YC S25) – Automate Windows legacy desktop apps](https://news.ycombinator.com/item?id=44901528)** — [Monday](https://theba.sh/2026-11-23) · also Saturday, Sunday
 
 **Funding and deals**
 
@@ -81,6 +81,7 @@ Grouped from 2 daily issues.
 - **[Dozens of court cases in England and Wales affected by undisclosed AI use in…** — [Thursday](https://theba.sh/2026-11-26)
 - **[‘It’s not helping’: calls for guardrails and regulations as AI use rises at US…** — [Friday](https://theba.sh/2026-11-27)
 - **[Amazon discriminated against Iranian job candidate under global hiring policy, Ontario tribunal…** — [Friday](https://theba.sh/2026-11-27)
+- **[I built a security-deposit court on GenLayer: AI validators rule claim by…** — [Sunday](https://theba.sh/2026-11-29)
 
 **Controversy**
 
@@ -164,11 +165,11 @@ Grouped from 2 daily issues.
 
 ### Sunday, Nov 29
 
-- These are the best AirPods deals for Black Friday
-- How to Use Snibl AI for Beginners (Free Guide 2026)
+- I Found the 55 Best Black Friday Tech Deals, Up to 50% Off (2026)
+- Whatever you do with AI, don’t use it to secretly record your dates
 - Everything That Happened in AI Today (Thursday, November 26, 2026)
-- Monthly Roundup #48: November 2026
-- OpenAI Somewhat Embeds Good Evaluators
+- 😸 Schools are hiding Google’s AI search answers
+- The Download: Innovators Under 35 nominations are open, and a bionic window into the mind
 
 [Open the daily issue](https://theba.sh/2026-11-29)
 
