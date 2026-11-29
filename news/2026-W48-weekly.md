@@ -2,13 +2,13 @@
 
 # theba.sh weekly - Nov 23 - Nov 29, 2026
 
-*7 daily digests · 156 distinct stories after dedupe*
+*7 daily digests · 155 distinct stories after dedupe*
 
 ---
 
 ## Week in One Screen
 
-This recap indexes Nov 23 through Nov 29, 2026. 7 daily issues contributed 266 headlines and quick hits. After deduplication, 156 distinct stories remain, grouped by topic below. The writeups live on the linked daily issues; this page is the map.
+This recap indexes Nov 23 through Nov 29, 2026. 7 daily issues contributed 266 headlines and quick hits. After deduplication, 155 distinct stories remain, grouped by topic below. The writeups live on the linked daily issues; this page is the map.
 
 ## Biggest Shifts
 
@@ -164,11 +164,11 @@ Grouped from 2 daily issues.
 
 ### Sunday, Nov 29
 
-- I Found the 44 Best Black Friday Tech Deals, Up to 50% Off (2026)
+- These are the best AirPods deals for Black Friday
+- How to Use Snibl AI for Beginners (Free Guide 2026)
 - Everything That Happened in AI Today (Thursday, November 26, 2026)
-- The Download: Innovators Under 35 nominations are open, and a bionic window into the mind
-- Starting each agent task on the account with room left
-- Anthropic denies that Claude is ‘trained to sabotage work’
+- Monthly Roundup #48: November 2026
+- OpenAI Somewhat Embeds Good Evaluators
 
 [Open the daily issue](https://theba.sh/2026-11-29)
 
