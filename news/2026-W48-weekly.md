@@ -2,13 +2,13 @@
 
 # theba.sh weekly - Nov 23 - Nov 29, 2026
 
-*7 daily digests · 156 distinct stories after dedupe*
+*7 daily digests · 162 distinct stories after dedupe*
 
 ---
 
 ## Week in One Screen
 
-This recap indexes Nov 23 through Nov 29, 2026. 7 daily issues contributed 266 headlines and quick hits. After deduplication, 156 distinct stories remain, grouped by topic below. The writeups live on the linked daily issues; this page is the map.
+This recap indexes Nov 23 through Nov 29, 2026. 7 daily issues contributed 266 headlines and quick hits. After deduplication, 162 distinct stories remain, grouped by topic below. The writeups live on the linked daily issues; this page is the map.
 
 ## Biggest Shifts
 
@@ -42,11 +42,11 @@ Grouped from 3 daily issues.
 
 **Source trail:** [Friday](https://theba.sh/2026-11-27), [Saturday](https://theba.sh/2026-11-28), [Sunday](https://theba.sh/2026-11-29)
 
-### Anthropic denies that Claude is ‘trained to sabotage work’
+### Jensen Huang Is Back as Nvidia CEO
 
 Grouped from 2 daily issues.
 
-**Source trail:** [Saturday](https://theba.sh/2026-11-28), [Sunday](https://theba.sh/2026-11-29)
+**Source trail:** [Monday](https://theba.sh/2026-11-23), [Tuesday](https://theba.sh/2026-11-24)
 
 ## By Topic
 
@@ -57,7 +57,7 @@ Grouped from 2 daily issues.
 - **[Seeing the Invisible: How Vision-Language Models Read, Predict and Trace Radio Fields](https://huggingface.co/papers/2611.28123)** — [Monday](https://theba.sh/2026-11-23)
 - **[How Feedback-Free Self-Evolution Reshapes Agent Skills: A Systematic Study](https://huggingface.co/papers/2611.25534)** — [Monday](https://theba.sh/2026-11-23)
 - **[mlflow/mlflow: The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all](https://github.com/mlflow/mlflow)** — [Monday](https://theba.sh/2026-11-23) · also Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday
-- **[Lightning-AI/pytorch-lightning: Pretrain, finetune ANY AI model of ANY size on 1 or 10,000+ GPUs with zero code…** — [Monday](https://theba.sh/2026-11-23) · also Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday
+- **[Lightning-AI/pytorch-lightning: Pretrain, finetune ANY AI model of ANY size on 1 or 10,000+ GPUs with zero code…** — [Monday](https://theba.sh/2026-11-23) · also Tuesday, Wednesday, Thursday, Friday, Saturday
 - **[lutzroeder/netron: Visualizer for neural network, deep learning and machine learning models](https://github.com/lutzroeder/netron)** — [Monday](https://theba.sh/2026-11-23) · also Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday
 - **[Launch HN: Cyberdesk (YC S25) – Automate Windows legacy desktop apps](https://news.ycombinator.com/item?id=44901528)** — [Monday](https://theba.sh/2026-11-23) · also Saturday, Sunday
 
@@ -81,7 +81,6 @@ Grouped from 2 daily issues.
 - **[Dozens of court cases in England and Wales affected by undisclosed AI use in…** — [Thursday](https://theba.sh/2026-11-26)
 - **[‘It’s not helping’: calls for guardrails and regulations as AI use rises at US…** — [Friday](https://theba.sh/2026-11-27)
 - **[Amazon discriminated against Iranian job candidate under global hiring policy, Ontario tribunal…** — [Friday](https://theba.sh/2026-11-27)
-- **[I built a security-deposit court on GenLayer: AI validators rule claim by…** — [Sunday](https://theba.sh/2026-11-29)
 
 **Controversy**
 
@@ -89,10 +88,10 @@ Grouped from 2 daily issues.
 - **[China car ban at the 'one yard line' in Congress](https://www.businessinsider.com/china-car-ban-congress-2026-11)** — [Thursday](https://theba.sh/2026-11-26)
 - **[Backlash over AI power costs threatens $67bn NextEra-Dominion deal](https://www.ft.com/content/1f4095cb-c032-414f-9858-554c8b82b145?syn-25a6b1a6=1)** — [Thursday](https://theba.sh/2026-11-26)
 - **[Meta whistleblower calls on Burnham to go further with ban on…** — [Friday](https://theba.sh/2026-11-27)
+- **[Cross-Border Treasury & FX Risk Gate Brief (2026-11-30)](https://dev.to/blocknine0/cross-border-treasury-fx-risk-gate-brief-2026-11-30-49lg)** — [Sunday](https://theba.sh/2026-11-29)
 
 **Builder notes**
 
-- **Jensen Huang Is Back as Nvidia CEO** — [Monday](https://theba.sh/2026-11-23) · also Tuesday
 - **OpenAI and Cisco introduce Shirudo** — [Monday](https://theba.sh/2026-11-23)
 - **The Download: a living liver, a billion-dollar battery deal, and AI hype** — [Monday](https://theba.sh/2026-11-23)
 - **Trump made up to $15mn on Nvidia shares after Huang’s return** — [Monday](https://theba.sh/2026-11-23)
@@ -100,6 +99,7 @@ Grouped from 2 daily issues.
 - **Tech leaders are celebrating Jensen Huang’s return** — [Monday](https://theba.sh/2026-11-23)
 - **[From Points to Trajectories: Rethinking Multimodal Alignment for Physical Events](https://huggingface.co/papers/2611.24249)** — [Monday](https://theba.sh/2026-11-23)
 - **[Which Dwarf Is This? Doppeldwarf-306 and Near-Identical Instance Retrieval](https://huggingface.co/papers/2611.27490)** — [Monday](https://theba.sh/2026-11-23)
+- **[AutoBNN: Probabilistic time series forecasting with compositional bayesian neural…** — [Monday](https://theba.sh/2026-11-23)
 
 ## Daily Signal Log
 
@@ -166,10 +166,10 @@ Grouped from 2 daily issues.
 ### Sunday, Nov 29
 
 - I Found the 55 Best Black Friday Tech Deals, Up to 50% Off (2026)
-- Whatever you do with AI, don’t use it to secretly record your dates
+- Best Apple Cyber Monday Deals: Record Low Prices on AirPods, Macs, and More
 - Everything That Happened in AI Today (Thursday, November 26, 2026)
-- 😸 Schools are hiding Google’s AI search answers
 - The Download: Innovators Under 35 nominations are open, and a bionic window into the mind
+- How to Deploy Filament by Galaxy (and Why CDC Won't Run on the Local CLI)
 
 [Open the daily issue](https://theba.sh/2026-11-29)
 
@@ -182,9 +182,9 @@ These stories showed up on more than one day:
 - **Everything That Happened in AI Today (Thursday, November 26, 2026)** — Wednesday, Thursday, Friday, Saturday, Sunday
 - **[AINews] Gemini 4 Neon marks GDM's full return as a Frontier Lab** — Monday, Tuesday, Wednesday
 - **The Download: Innovators Under 35 nominations are open, and a bionic window into the mind** — Friday, Saturday, Sunday
-- **Anthropic denies that Claude is ‘trained to sabotage work’** — Saturday, Sunday
 - **Jensen Huang Is Back as Nvidia CEO** — Monday, Tuesday
 - **[f/prompts.chat: f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and op](https://github.com/f/prompts.chat)** — Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday
+- **[lutzroeder/netron: Visualizer for neural network, deep learning and machine learning models](https://github.com/lutzroeder/netron)** — Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday
 
 ---
 
