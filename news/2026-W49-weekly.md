@@ -18,12 +18,6 @@ Grouped from 7 daily issues.
 
 **Source trail:** [Monday](https://theba.sh/2026-11-30), [Tuesday](https://theba.sh/2026-12-01), [Wednesday](https://theba.sh/2026-12-02), [Thursday](https://theba.sh/2026-12-03), [Friday](https://theba.sh/2026-12-04), [Saturday](https://theba.sh/2026-12-05), [Sunday](https://theba.sh/2026-12-06)
 
-### Run Claude Code and Codex in parallel git worktrees (with your .env files)
-
-Grouped from 3 daily issues.
-
-**Source trail:** [Friday](https://theba.sh/2026-12-04), [Saturday](https://theba.sh/2026-12-05), [Sunday](https://theba.sh/2026-12-06)
-
 ### Building the next cognitive network
 
 Grouped from 2 daily issues.
@@ -47,6 +41,12 @@ Grouped from 2 daily issues.
 Grouped from 2 daily issues.
 
 **Source trail:** [Saturday](https://theba.sh/2026-12-05), [Sunday](https://theba.sh/2026-12-06)
+
+### OpenAI’s annualized revenue reportedly hovers at $50B
+
+Grouped from 2 daily issues.
+
+**Source trail:** [Friday](https://theba.sh/2026-12-04), [Saturday](https://theba.sh/2026-12-05)
 
 ## By Topic
 
@@ -154,11 +154,11 @@ Grouped from 2 daily issues.
 
 ### Sunday, Dec 06
 
+- NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026
 - OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’
 - The Organizational AI Gap
-- Top 100 Papers of 2026 — NeurIPS 2026 Preview with alphaXiv
-- Cursor Context Loss in Large Repos: Causes and Practical Fixes
-- I Ran a 5-AI Relay to Brainstorm Non-Overlapping MCP Use Cases — Here's How llms.txt & Each AI Behaved
+- Building Tool-Calling AI Agents with LangChain, LangGraph, Gemini and PostgreSQL | AI Engineering Series #5
+- Antigravity Hit 5M Users and Google Reset the Quota. The Metering Is the Story
 
 [Open the daily issue](https://theba.sh/2026-12-06)
 
@@ -167,12 +167,12 @@ Grouped from 2 daily issues.
 These stories showed up on more than one day:
 
 - **How agents are reshaping software engineering** — Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday
-- **Run Claude Code and Codex in parallel git worktrees (with your .env files)** — Friday, Saturday, Sunday
 - **Building the next cognitive network** — Tuesday, Saturday
 - **Everything That Happened in AI Today (Thursday, December 3, 2026)** — Tuesday, Wednesday
 - **Launch HN: TeamOut (YC W22) – AI agent for planning company retreats** — Saturday, Sunday
 - **OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’** — Saturday, Sunday
 - **OpenAI’s annualized revenue reportedly hovers at $50B** — Friday, Saturday
+- **Run Claude Code and Codex in parallel git worktrees (with your .env files)** — Friday, Saturday
 - **[f/prompts.chat: f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and op](https://github.com/f/prompts.chat)** — Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday
 
 ---
