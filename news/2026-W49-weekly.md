@@ -156,9 +156,9 @@ Grouped from 2 daily issues.
 
 - NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026
 - OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’
+- How to Organize a Team of AI Agents: 15+ Ways
 - The Organizational AI Gap
-- Building Tool-Calling AI Agents with LangChain, LangGraph, Gemini and PostgreSQL | AI Engineering Series #5
-- Antigravity Hit 5M Users and Google Reset the Quota. The Metering Is the Story
+- 😺 OpenAI Foundation funds nonprofit AI jobs
 
 [Open the daily issue](https://theba.sh/2026-12-06)
 
