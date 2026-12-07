@@ -2,13 +2,13 @@
 
 # theba.sh weekly - Nov 30 - Dec 06, 2026
 
-*7 daily digests · 172 distinct stories after dedupe*
+*7 daily digests · 181 distinct stories after dedupe*
 
 ---
 
 ## Week in One Screen
 
-This recap indexes Nov 30 through Dec 06, 2026. 7 daily issues contributed 266 headlines and quick hits. After deduplication, 172 distinct stories remain, grouped by topic below. The writeups live on the linked daily issues; this page is the map.
+This recap indexes Nov 30 through Dec 06, 2026. 7 daily issues contributed 266 headlines and quick hits. After deduplication, 181 distinct stories remain, grouped by topic below. The writeups live on the linked daily issues; this page is the map.
 
 ## Biggest Shifts
 
@@ -20,23 +20,23 @@ Grouped from 7 daily issues.
 
 ### Building the next cognitive network
 
-Grouped from 2 daily issues.
+Grouped from 3 daily issues.
 
-**Source trail:** [Tuesday](https://theba.sh/2026-12-01), [Saturday](https://theba.sh/2026-12-05)
+**Source trail:** [Tuesday](https://theba.sh/2026-12-01), [Saturday](https://theba.sh/2026-12-05), [Sunday](https://theba.sh/2026-12-06)
 
 ### Everything That Happened in AI Today (Thursday, December 3, 2026)
 
-Grouped from 2 daily issues.
+Grouped from 3 daily issues.
 
-**Source trail:** [Tuesday](https://theba.sh/2026-12-01), [Wednesday](https://theba.sh/2026-12-02)
+**Source trail:** [Tuesday](https://theba.sh/2026-12-01), [Wednesday](https://theba.sh/2026-12-02), [Sunday](https://theba.sh/2026-12-06)
 
-### Launch HN: TeamOut (YC W22) – AI agent for planning company retreats
+### Launch HN: Cyberdesk (YC S25) – Automate Windows legacy desktop apps
 
 Grouped from 2 daily issues.
 
 **Source trail:** [Saturday](https://theba.sh/2026-12-05), [Sunday](https://theba.sh/2026-12-06)
 
-### OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’
+### Launch HN: TeamOut (YC W22) – AI agent for planning company retreats
 
 Grouped from 2 daily issues.
 
@@ -67,6 +67,7 @@ Grouped from 2 daily issues.
 - **[Stripe acquires ArchAstro, a Seattle AI startup led by a former exec at the payments…** — [Tuesday](https://theba.sh/2026-12-01)
 - **[Ex-AWS leaders raise $2M for Blunom, a Seattle-area startup aiming to rein in corporate…** — [Wednesday](https://theba.sh/2026-12-02) · also Thursday
 - **[Google’s former top scientist raises $1.2bn for AI start-up](https://www.ft.com/content/58cb20e7-359f-4bc3-a30f-eeb271a57235?syn-25a6b1a6=1)** — [Wednesday](https://theba.sh/2026-12-02)
+- **[Moore Threads Shares Rise as Lockup of $1.2 Billion IPO…** — [Sunday](https://theba.sh/2026-12-06)
 
 **Policy**
 
@@ -155,10 +156,10 @@ Grouped from 2 daily issues.
 ### Sunday, Dec 06
 
 - NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026
-- OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’
-- How to Organize a Team of AI Agents: 15+ Ways
 - The Organizational AI Gap
-- 😺 OpenAI Foundation funds nonprofit AI jobs
+- Why Multi-Agent AI Coding Fails Without Domain-Driven Design
+- The Agentic Commerce community on Zenodo is open to outside papers
+- Launch HN: TeamOut (YC W22) – AI agent for planning company retreats
 
 [Open the daily issue](https://theba.sh/2026-12-06)
 
@@ -167,10 +168,10 @@ Grouped from 2 daily issues.
 These stories showed up on more than one day:
 
 - **How agents are reshaping software engineering** — Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday
-- **Building the next cognitive network** — Tuesday, Saturday
-- **Everything That Happened in AI Today (Thursday, December 3, 2026)** — Tuesday, Wednesday
+- **Building the next cognitive network** — Tuesday, Saturday, Sunday
+- **Everything That Happened in AI Today (Thursday, December 3, 2026)** — Tuesday, Wednesday, Sunday
+- **Launch HN: Cyberdesk (YC S25) – Automate Windows legacy desktop apps** — Saturday, Sunday
 - **Launch HN: TeamOut (YC W22) – AI agent for planning company retreats** — Saturday, Sunday
-- **OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’** — Saturday, Sunday
 - **OpenAI’s annualized revenue reportedly hovers at $50B** — Friday, Saturday
 - **Run Claude Code and Codex in parallel git worktrees (with your .env files)** — Friday, Saturday
 - **[f/prompts.chat: f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and op](https://github.com/f/prompts.chat)** — Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday
