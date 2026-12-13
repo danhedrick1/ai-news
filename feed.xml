@@ -11,17 +11,20 @@
 
 # theba.sh — December 13, 2026
 
-*26 sources · 166 stories · ranked by impact · headlines and source summaries*
+*26 sources · 177 stories · ranked by impact · headlines and source summaries*
 
 ---
 
 ## stdout // the big story
 
-### VRAM-Safe Subprocess Orchestration &amp; Dead-Letter Queues for 24/7 8GB-GPU Python Agents
+### What Is Neuralese? How AI Agents Communicate Without Words
 
-*[tool]* dev.to AI · 0h ago
+*[tool]* Turing Post · 2h ago
 
-Anyone running local AI agents on an 8GB GPU workstation quickly hits the same wall: individual inference or rendering steps succeed in isolation, yet chaining a vision model, a speech transcriber, and an image pipeline inside on</description>
+How latent communication works, how it compares to MCP and A2A, what the 2026 benchmarks actually show, and what deserves your attention right now
+
+**Source:** [Turing Post](https://www.turingpost.com/p/what-is-neuralese)
+[Read more →](https://www.turingp</description>
       <pubDate>Sun, 13 Dec 2026 12:00:00 +0000</pubDate>
       <guid>https://theba.sh/2026-12-13</guid>
     </item>
