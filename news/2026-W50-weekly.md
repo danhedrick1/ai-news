@@ -30,23 +30,23 @@ Grouped from 4 daily issues.
 
 **Source trail:** [Monday](https://theba.sh/2026-12-07), [Tuesday](https://theba.sh/2026-12-08), [Wednesday](https://theba.sh/2026-12-09), [Thursday](https://theba.sh/2026-12-10)
 
-### Priceline Promo Codes & Coupons: 10% Off December 2026
-
-Grouped from 3 daily issues.
-
-**Source trail:** [Friday](https://theba.sh/2026-12-11), [Saturday](https://theba.sh/2026-12-12), [Sunday](https://theba.sh/2026-12-13)
-
 ### How much water and electricity does AI use?
 
 Grouped from 2 daily issues.
 
 **Source trail:** [Monday](https://theba.sh/2026-12-07), [Wednesday](https://theba.sh/2026-12-09)
 
-### Launch HN: Cyberdesk (YC S25) – Automate Windows legacy desktop apps
+### Introducing GPT‑6.3 Astra
 
 Grouped from 2 daily issues.
 
-**Source trail:** [Thursday](https://theba.sh/2026-12-10), [Sunday](https://theba.sh/2026-12-13)
+**Source trail:** [Friday](https://theba.sh/2026-12-11), [Sunday](https://theba.sh/2026-12-13)
+
+### Priceline Promo Codes & Coupons: 10% Off December 2026
+
+Grouped from 2 daily issues.
+
+**Source trail:** [Friday](https://theba.sh/2026-12-11), [Saturday](https://theba.sh/2026-12-12)
 
 ## By Topic
 
@@ -164,11 +164,11 @@ Grouped from 2 daily issues.
 
 ### Sunday, Dec 13
 
-- VRAM-Safe Subprocess Orchestration & Dead-Letter Queues for 24/7 8GB-GPU Python Agents
-- Sportsman's Warehouse Promo Code: Save in December 2026
+- What Is Neuralese? How AI Agents Communicate Without Words
+- Running Two AI Agents as a Team: My Tandem Workflow (and What Broke)
+- How I test that a coding agent won’t overwrite my edits
+- My 4B agent quit Zork after 13 moves and kept talking for 67 more calls. Sentry's traces showed me the loop.
 - Launch HN: TeamOut (YC W22) – AI agent for planning company retreats
-- Letting agents edit shared work safely
-- My single-threaded brain survival guide
 
 [Open the daily issue](https://theba.sh/2026-12-13)
 
@@ -179,9 +179,9 @@ These stories showed up on more than one day:
 - **Everything That Happened in AI Today (Monday, December 7, 2026)** — Monday, Tuesday, Wednesday, Thursday, Friday
 - **Launch HN: TeamOut (YC W22) – AI agent for planning company retreats** — Monday, Thursday, Saturday, Sunday
 - **NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026** — Monday, Tuesday, Wednesday, Thursday
-- **Priceline Promo Codes & Coupons: 10% Off December 2026** — Friday, Saturday, Sunday
 - **How much water and electricity does AI use?** — Monday, Wednesday
-- **Launch HN: Cyberdesk (YC S25) – Automate Windows legacy desktop apps** — Thursday, Sunday
+- **Introducing GPT‑6.3 Astra** — Friday, Sunday
+- **Priceline Promo Codes & Coupons: 10% Off December 2026** — Friday, Saturday
 - **[f/prompts.chat: f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and op](https://github.com/f/prompts.chat)** — Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday
 - **[lutzroeder/netron: Visualizer for neural network, deep learning and machine learning models](https://github.com/lutzroeder/netron)** — Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday
 
