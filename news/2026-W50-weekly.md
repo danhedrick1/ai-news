@@ -42,11 +42,11 @@ Grouped from 2 daily issues.
 
 **Source trail:** [Monday](https://theba.sh/2026-12-07), [Wednesday](https://theba.sh/2026-12-09)
 
-### [f/prompts.chat: f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and op](https://github.com/f/prompts.chat)
+### Launch HN: Cyberdesk (YC S25) – Automate Windows legacy desktop apps
 
-Grouped from 7 daily issues.
+Grouped from 2 daily issues.
 
-**Source trail:** [Monday](https://theba.sh/2026-12-07), [Tuesday](https://theba.sh/2026-12-08), [Wednesday](https://theba.sh/2026-12-09), [Thursday](https://theba.sh/2026-12-10), [Friday](https://theba.sh/2026-12-11), [Saturday](https://theba.sh/2026-12-12), [Sunday](https://theba.sh/2026-12-13)
+**Source trail:** [Thursday](https://theba.sh/2026-12-10), [Sunday](https://theba.sh/2026-12-13)
 
 ## By Topic
 
@@ -97,8 +97,8 @@ Grouped from 7 daily issues.
 - **[JELLO: Learning to Loop Diffusion Transformers for Reward Alignment](https://huggingface.co/papers/2612.09015)** — [Monday](https://theba.sh/2026-12-07)
 - **[UniGaussianGPT: Unified Autoregressive Understanding and Generation of Composable 3D Gaussian Scenes](https://huggingface.co/papers/2612.07585)** — [Monday](https://theba.sh/2026-12-07)
 - **[SetCon: Setup-Conditioned IMU-Language Learning from 3D Human Motion](https://huggingface.co/papers/2611.32548)** — [Monday](https://theba.sh/2026-12-07)
+- **[f/prompts.chat: f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and op](https://github.com/f/prompts.chat)** — [Monday](https://theba.sh/2026-12-07) · also Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday
 - **[screenpipe/screenpipe: YC (S26) | Screenpipe finds the work worth automating | Continuously record computer work locally…** — [Monday](https://theba.sh/2026-12-07) · also Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday
-- **[rohitg00/ai-engineering-from-scratch: Learn AI Engineering! Learn it. Build it. Ship it for others.](https://github.com/rohitg00/ai-engineering-from-scratch)** — [Monday](https://theba.sh/2026-12-07) · also Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday
 
 ## Daily Signal Log
 
@@ -164,11 +164,11 @@ Grouped from 7 daily issues.
 
 ### Sunday, Dec 13
 
-- Booking.com Promo Codes: 20% Off | December 2026
-- DadosNow Agent Kit: a plan, a real test and a review before every git push
-- ReplayOS – Open-Source Local-First Debugging & Replay for AI Agents
+- VRAM-Safe Subprocess Orchestration & Dead-Letter Queues for 24/7 8GB-GPU Python Agents
+- Sportsman's Warehouse Promo Code: Save in December 2026
 - Launch HN: TeamOut (YC W22) – AI agent for planning company retreats
-- API.market MCP Gateway: Current Setup, Pricing and a First Workflow
+- Letting agents edit shared work safely
+- My single-threaded brain survival guide
 
 [Open the daily issue](https://theba.sh/2026-12-13)
 
@@ -181,9 +181,9 @@ These stories showed up on more than one day:
 - **NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026** — Monday, Tuesday, Wednesday, Thursday
 - **Priceline Promo Codes & Coupons: 10% Off December 2026** — Friday, Saturday, Sunday
 - **How much water and electricity does AI use?** — Monday, Wednesday
+- **Launch HN: Cyberdesk (YC S25) – Automate Windows legacy desktop apps** — Thursday, Sunday
 - **[f/prompts.chat: f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and op](https://github.com/f/prompts.chat)** — Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday
 - **[lutzroeder/netron: Visualizer for neural network, deep learning and machine learning models](https://github.com/lutzroeder/netron)** — Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday
-- **[mlflow/mlflow: The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all](https://github.com/mlflow/mlflow)** — Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday
 
 ---
 
