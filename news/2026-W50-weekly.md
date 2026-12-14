@@ -2,13 +2,13 @@
 
 # theba.sh weekly - Dec 07 - Dec 13, 2026
 
-*7 daily digests · 164 distinct stories after dedupe*
+*7 daily digests · 168 distinct stories after dedupe*
 
 ---
 
 ## Week in One Screen
 
-This recap indexes Dec 07 through Dec 13, 2026. 7 daily issues contributed 266 headlines and quick hits. After deduplication, 164 distinct stories remain, grouped by topic below. The writeups live on the linked daily issues; this page is the map.
+This recap indexes Dec 07 through Dec 13, 2026. 7 daily issues contributed 266 headlines and quick hits. After deduplication, 168 distinct stories remain, grouped by topic below. The writeups live on the linked daily issues; this page is the map.
 
 ## Biggest Shifts
 
@@ -18,17 +18,17 @@ Grouped from 5 daily issues.
 
 **Source trail:** [Monday](https://theba.sh/2026-12-07), [Tuesday](https://theba.sh/2026-12-08), [Wednesday](https://theba.sh/2026-12-09), [Thursday](https://theba.sh/2026-12-10), [Friday](https://theba.sh/2026-12-11)
 
+### NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026
+
+Grouped from 5 daily issues.
+
+**Source trail:** [Monday](https://theba.sh/2026-12-07), [Tuesday](https://theba.sh/2026-12-08), [Wednesday](https://theba.sh/2026-12-09), [Thursday](https://theba.sh/2026-12-10), [Sunday](https://theba.sh/2026-12-13)
+
 ### Launch HN: TeamOut (YC W22) – AI agent for planning company retreats
 
 Grouped from 4 daily issues.
 
 **Source trail:** [Monday](https://theba.sh/2026-12-07), [Thursday](https://theba.sh/2026-12-10), [Saturday](https://theba.sh/2026-12-12), [Sunday](https://theba.sh/2026-12-13)
-
-### NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026
-
-Grouped from 4 daily issues.
-
-**Source trail:** [Monday](https://theba.sh/2026-12-07), [Tuesday](https://theba.sh/2026-12-08), [Wednesday](https://theba.sh/2026-12-09), [Thursday](https://theba.sh/2026-12-10)
 
 ### How much water and electricity does AI use?
 
@@ -36,17 +36,17 @@ Grouped from 2 daily issues.
 
 **Source trail:** [Monday](https://theba.sh/2026-12-07), [Wednesday](https://theba.sh/2026-12-09)
 
-### Introducing GPT‑6.3 Astra
-
-Grouped from 2 daily issues.
-
-**Source trail:** [Friday](https://theba.sh/2026-12-11), [Sunday](https://theba.sh/2026-12-13)
-
 ### Priceline Promo Codes & Coupons: 10% Off December 2026
 
 Grouped from 2 daily issues.
 
 **Source trail:** [Friday](https://theba.sh/2026-12-11), [Saturday](https://theba.sh/2026-12-12)
+
+### [f/prompts.chat: f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and op](https://github.com/f/prompts.chat)
+
+Grouped from 7 daily issues.
+
+**Source trail:** [Monday](https://theba.sh/2026-12-07), [Tuesday](https://theba.sh/2026-12-08), [Wednesday](https://theba.sh/2026-12-09), [Thursday](https://theba.sh/2026-12-10), [Friday](https://theba.sh/2026-12-11), [Saturday](https://theba.sh/2026-12-12), [Sunday](https://theba.sh/2026-12-13)
 
 ## By Topic
 
@@ -97,8 +97,8 @@ Grouped from 2 daily issues.
 - **[JELLO: Learning to Loop Diffusion Transformers for Reward Alignment](https://huggingface.co/papers/2612.09015)** — [Monday](https://theba.sh/2026-12-07)
 - **[UniGaussianGPT: Unified Autoregressive Understanding and Generation of Composable 3D Gaussian Scenes](https://huggingface.co/papers/2612.07585)** — [Monday](https://theba.sh/2026-12-07)
 - **[SetCon: Setup-Conditioned IMU-Language Learning from 3D Human Motion](https://huggingface.co/papers/2611.32548)** — [Monday](https://theba.sh/2026-12-07)
-- **[f/prompts.chat: f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and op](https://github.com/f/prompts.chat)** — [Monday](https://theba.sh/2026-12-07) · also Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday
 - **[screenpipe/screenpipe: YC (S26) | Screenpipe finds the work worth automating | Continuously record computer work locally…** — [Monday](https://theba.sh/2026-12-07) · also Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday
+- **[rohitg00/ai-engineering-from-scratch: Learn AI Engineering! Learn it. Build it. Ship it for others.](https://github.com/rohitg00/ai-engineering-from-scratch)** — [Monday](https://theba.sh/2026-12-07) · also Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday
 
 ## Daily Signal Log
 
@@ -164,11 +164,11 @@ Grouped from 2 daily issues.
 
 ### Sunday, Dec 13
 
-- What Is Neuralese? How AI Agents Communicate Without Words
-- Running Two AI Agents as a Team: My Tandem Workflow (and What Broke)
-- How I test that a coding agent won’t overwrite my edits
-- My 4B agent quit Zork after 13 moves and kept talking for 67 more calls. Sentry's traces showed me the loop.
-- Launch HN: TeamOut (YC W22) – AI agent for planning company retreats
+- 16 Outstanding Research Papers from NeurIPS 2026
+- Claude users’ biggest request is AI safety
+- 😺 Open-weight models took 62% of AI traffic
+- AI Voice Agent Cost Per Minute (2026): Vapi, Retell & OpenAI
+- Molmo 3: What Spatial Outputs Change for Vision-Language Applications
 
 [Open the daily issue](https://theba.sh/2026-12-13)
 
@@ -177,13 +177,13 @@ Grouped from 2 daily issues.
 These stories showed up on more than one day:
 
 - **Everything That Happened in AI Today (Monday, December 7, 2026)** — Monday, Tuesday, Wednesday, Thursday, Friday
+- **NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026** — Monday, Tuesday, Wednesday, Thursday, Sunday
 - **Launch HN: TeamOut (YC W22) – AI agent for planning company retreats** — Monday, Thursday, Saturday, Sunday
-- **NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026** — Monday, Tuesday, Wednesday, Thursday
 - **How much water and electricity does AI use?** — Monday, Wednesday
-- **Introducing GPT‑6.3 Astra** — Friday, Sunday
 - **Priceline Promo Codes & Coupons: 10% Off December 2026** — Friday, Saturday
 - **[f/prompts.chat: f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and op](https://github.com/f/prompts.chat)** — Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday
 - **[lutzroeder/netron: Visualizer for neural network, deep learning and machine learning models](https://github.com/lutzroeder/netron)** — Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday
+- **[mlflow/mlflow: The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all](https://github.com/mlflow/mlflow)** — Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday
 
 ---
 
