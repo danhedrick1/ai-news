@@ -1,741 +1,6 @@
 {
   "stories": [
     {
-      "date": "2026-12-06",
-      "fingerprint": "2026 alphaxiv neurips papers preview",
-      "title": "Top 100 Papers of 2026 \u2014 NeurIPS 2026 Preview with alphaXiv"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "causes context cursor fixes large loss practical repos",
-      "title": "Cursor Context Loss in Large Repos: Causes and Practical Fixes"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "behaved brainstorm cases each heres llmstxt nonoverlapping relay",
-      "title": "I Ran a 5-AI Relay to Brainstorm Non-Overlapping MCP Use Cases \u2014 Here's How llms.txt & Each AI Behaved"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "benchmark file python relay seconds",
-      "title": "Benchmark any LLM API relay in 30 seconds with one Python file"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "learned models plausible present reading",
-      "title": "Reading Log #13 \u2014 The models learned \u201cplausible\u201d. Not \u201cpresent\u201d."
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "agents issue needs tracker",
-      "title": "What an issue tracker for AI agents needs"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "claude code deleted files heres stop",
-      "title": "Claude Code Deleted My Files. Here's How I Stop It Now"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "claude code relay through",
-      "title": "Claude Code through a relay: the 401 / 403 / 404 map"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "anthropics boom coding pushed replace",
-      "title": "Anthropic's AI coding boom pushed it to replace Git"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "bedfordshire carbon challenge datacentre emissions faces legal plan",
-      "title": "Bedfordshire datacentre plan faces legal challenge over carbon emissions"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "2026 automation business custom invoice small tools",
-      "title": "Invoice Automation for Small Business with AI: Tools vs Custom (2026)"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "bill compute next water",
-      "title": "Why Your Next AI Bill Will Be About Water, Not Compute"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "4row dataset famous learn model",
-      "title": "The 4-row dataset that a famous AI model could not learn"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "embedded rust scratch",
-      "title": "Embedded Rust from Scratch"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "apple bfloat16 intel",
-      "title": "Intel Xe3 vs Apple M2 bfloat16 gap"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "aseprite maker model",
-      "title": "Aseprite Model Maker 3D"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "forester sped",
-      "title": "How we sped up Forester by 10x"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "2028 chuck reelection schumer seek wont",
-      "title": "Chuck Schumer won't seek reelection in 2028"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "advent calendar craze holiday media shopping social takes",
-      "title": "Advent calendar craze takes over social media, holiday shopping"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "building haven music safe slop tidal",
-      "title": "Tidal Is Building a Safe Haven From AI Music Slop"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "2026 best heaters measured mistreated space tested",
-      "title": "8 Best Space Heaters (2026): Tested, Measured, and Mistreated"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "akai beat minutes review sample",
-      "title": "Akai MPC Sample Review: I Made a Beat in 5 Minutes"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "complex empty once reveals seemed space",
-      "title": "A New Map Reveals That Empty Space Is far More Complex Than It Once Seemed"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "depot home pond questions retention snorkeling went",
-      "title": "A Few Questions for the Guy Who Went Snorkeling in a Home Depot Retention Pond"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "business calls regulate rejects secretary",
-      "title": "UK business secretary rejects calls for new law to regulate AI"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "back christmas close etsy period policy sellers shops stab",
-      "title": "\u2018Stab in the back\u2019: Sellers close shops on Etsy in key Christmas period over new AI policy"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "anger datacentres does harris john multiply peoples rebellion start witnessed",
-      "title": "As datacentres multiply, so does the people\u2019s anger. The rebellion I witnessed is just the start | John Harris"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "africas cyberattack declares force majeure south transnet",
-      "title": "South Africa\u2019s Transnet Declares Force Majeure After Cyberattack"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "chartered curbs mass outage security standard suffers",
-      "title": "Standard Chartered Suffers Mass Outage After Security Curbs"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "20000 chinas cluster delivers gpus moore threads",
-      "title": "China\u2019s Moore Threads Delivers 20,000 GPUs for AI Cluster"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "china data firms inspected issues police",
-      "title": "China Police Find AI Data Issues at Over 60% of Firms Inspected"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "adds indie iphone like missing spotlight streamlined widgets youd",
-      "title": "Indie App Spotlight: \u2018Streamlined\u2019 adds the missing widgets you\u2019d like to see on iPhone"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "alarmed filing investors late nvidias quarterly reportedly",
-      "title": "Investors Are Reportedly Alarmed That Nvidia\u2019s Quarterly SEC Filing Is Late"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "abroad best each friend home husbands kids leave months take year",
-      "title": "My best friend and I take our 8 kids abroad for 2 months each year. We leave our husbands at home."
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "adult being doing good learning less means mother sons young",
-      "title": "I have 3 young adult sons. I'm learning that being a good mother now means doing less, not more."
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "childhood doomsday includes items prepper raised some survival useful",
-      "title": "I was raised by a doomsday prepper. Now, my survival bag includes some useful items from my childhood."
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "card christmas contest decorations gift grocery hoas hundreds prize spent",
-      "title": "We spent hundreds on Christmas decorations to win our HOA's contest. Our prize was a $100 grocery gift card."
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "bending best biggest failure ferrari investments luca shares spoons",
-      "title": "Bending Spoons CEO Luca Ferrari shares his 2 best investments \u2014 and his biggest failure"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "ahead boses career rule used weekly",
-      "title": "The weekly rule Bose's CEO used to get ahead in her career"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "2000 according businesses done less people start",
-      "title": "6 businesses you can start with $2,000 or less, according to people who have done it"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "2026 employees gave mckinsey recap spotify wrappedstyle",
-      "title": "McKinsey gave its employees a Spotify Wrapped-style recap of their AI use in 2026"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "arsonists bankers buying extinguisher fire fume risk techs",
-      "title": "\u2018Buying a fire extinguisher from the arsonists\u2019: Bankers fume about Big Tech\u2019s AI risk"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "chipmakers dependence nvidia reduce seek",
-      "title": "Chipmakers seek to reduce dependence on Nvidia"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "emerge grief mathematicians must stages",
-      "title": "Mathematicians must emerge from the stages of AI grief"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "annual buffett imparted lessons letters life shareholder warren work",
-      "title": "The work and life lessons Warren Buffett imparted in his annual shareholder letters"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "2026 alphaxivs neurips papers preview",
-      "title": "NeurIPS 2026 Preview: alphaXiv\u2019s Top 100 Papers of 2026"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "agents building engineering gemini langchain langgraph postgresql series toolcalling",
-      "title": "Building Tool-Calling AI Agents with LangChain, LangGraph, Gemini and PostgreSQL | AI Engineering Series #5"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "antigravity google metering quota reset story users",
-      "title": "Antigravity Hit 5M Users and Google Reset the Quota. The Metering Is the Story"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "agent apple discusses exploring leatherlike replacement store techwoven",
-      "title": "Apple Discusses AI Agent App Store, Exploring Leather-Like TechWoven Replacement"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "agents argue cases claims receipts should small wanted",
-      "title": "Should AI Argue Small Claims Cases? 16 AI Agents Wanted Receipts."
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "aiwritten check code design drifts",
-      "title": "Why AI-written code drifts from the design, and how to check it"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "avoid batches claudes evals half message nightly price traps",
-      "title": "Run Your Nightly LLM Evals at Half Price: Claude's Message Batches API and the 5 Traps to Avoid"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "budgets custom expo markdown mobile native react revenuecat shipping streaming token",
-      "title": "Shipping an AI Mobile App in Expo (React Native): Streaming SSE, Custom Markdown AST, Token Budgets & RevenueCat"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "200b again crypto encryption fears growing problem rout spark strikes wolf",
-      "title": "AI's growing \"cry wolf\" problem strikes again as encryption fears spark $200B crypto rout"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "apple finewoven following material techwoven working",
-      "title": "Apple Working on New Material Following 'FineWoven' and 'TechWoven'"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "apple developing fake leather material replace report techwoven",
-      "title": "Apple developing new fake leather material to replace TechWoven: report"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "2027 beyond investors look stocks",
-      "title": "Investors Look Beyond AI Stocks for 2027"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "introducing orvix",
-      "title": "Introducing Orvix"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "2026 digital learning marketing practical roadmap",
-      "title": "A Practical Roadmap to Learning AI and Digital Marketing in 2026"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "breakdown cost developers development drives really",
-      "title": "What Really Drives AI App Development Cost: A Developer's Breakdown"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "bird configuration language lexer modules nixos parser specifications through turning",
-      "title": "Turning BIRD configuration language into NixOS modules through lexer and parser specifications"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "counter encrypt numbers random",
-      "title": "For random numbers on the GPU, encrypt a counter"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "2005 flexibility improved network resilience scalability stack stateless trickles",
-      "title": "Trickles: A Stateless Network Stack for Improved Scalability, Resilience, and Flexibility (2005)"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "deals house interfere machado scoop venezuelas warns white",
-      "title": "Scoop: White House warns Venezuela's Machado not to interfere with oil deals"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "down exclusive nsas scramble secret slow",
-      "title": "Exclusive: The NSA's secret scramble to slow down AI"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "behind curtain ducks lame",
-      "title": "Behind the Curtain: Two lame ducks"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "2028 cards play runup vance",
-      "title": "How Vance will play his cards in the run-up to 2028"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "amazon ends giftgiving holiday junk little piece plastic spoofs where",
-      "title": "\u2018A little piece of junk from Amazon\u2019: \u2018SNL\u2019 spoofs holiday gift-giving \u2014 and where all that plastic ends up"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "bioweapons check cyber etzioni expert loses rands router sleep wants",
-      "title": "Etzioni on AI: RAND\u2019s top AI cyber expert loses sleep over bioweapons, and wants you to check your router"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "airpods alltime back plus price stock",
-      "title": "AirPods Pro 3 Back in Stock at $149 All-Time Low Price, Plus AirPods 5 Hit $89"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "apple black friday lows returns series watch",
-      "title": "Apple Watch Series 12 Returns to Black Friday Lows at $100 Off"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "apple holiday season series should watch which",
-      "title": "Apple Watch SE 3 vs Series 12: Which should you buy this holiday season?"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "airpods drop even lower return",
-      "title": "AirPods Pro 3 return to $149 ($100 off), AirPods 5 drop even lower to $89"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "guide kill regulated safety switches testing",
-      "title": "How Could AI Be Regulated? A Guide to Kill Switches, Safety Testing and More"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "beach booked family flights gave kids roundtrip stars trip",
-      "title": "We booked a family beach trip with $160 round-trip flights. My kids gave it 5 stars."
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "center data engineers entrylevel president spacexs welders",
-      "title": "SpaceX's president says data center welders can now make more than entry-level engineers"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "bangkok brunch community friends grew hosted moved struggled women",
-      "title": "I moved to Bangkok at 28 and struggled to make friends. A brunch I hosted grew into a community of over 200 women."
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "clear jersey jimmy johns mikes ordered sandwiches subway there winner",
-      "title": "I ordered ham sandwiches at Jersey Mike's, Subway, and Jimmy John's. There was one clear winner."
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "attractions christmas cost disney holiday instead party person visit worlds",
-      "title": "Disney World's Christmas party can cost over $200 per person. Here are 8 holiday attractions I'd visit instead."
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "city midwest moved neared opposite reduce retirement smaller stress",
-      "title": "We moved from NYC to a smaller city in the Midwest to reduce our stress as we neared retirement. It did the opposite."
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "comfort cooker cozy meals slow",
-      "title": "18 cozy comfort meals you can make in a slow cooker"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "allies america chip controls must turn",
-      "title": "America must not turn its chip controls on allies"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "digital outage security stanchart suffers systems upgrading while",
-      "title": "StanChart suffers digital outage while upgrading security systems"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "2026 beginners free guide notetaker notion",
-      "title": "How to Use Notion Notetaker AI for Beginners (Free Guide 2026)"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "demonetizing music youtube",
-      "title": "YouTube is demonetizing AI music"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "attorney believe broke doesnt dont evidence general huang jensen nvidia",
-      "title": "The US attorney general says he doesn't believe Nvidia or Jensen Huang broke the law: 'We don't have evidence'"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "company huang idea jensen live night nvidias roasts saturday works",
-      "title": "'Saturday Night Live' roasts Nvidia's Jensen Huang: 'I have no idea how the company works'"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "agents organize team ways",
-      "title": "How to Organize a Team of AI Agents: 15+ Ways"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "foundation funds jobs nonprofit openai",
-      "title": "\ud83d\ude3a OpenAI Foundation funds nonprofit AI jobs"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "aibacked cryptography curbs mulls reuters work",
-      "title": "NSA Mulls Curbs on AI-Backed Cryptography Work, Reuters Says"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "bitcoin claim debunked encryption openai pbqp proof safe",
-      "title": "OpenAI P=BQP Proof Claim Debunked: Is RSA and Bitcoin Encryption Safe?"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "alone disagreed half models nobody stood times",
-      "title": "Half the times AI models disagreed, nobody stood alone"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "agents apple build store",
-      "title": "Apple could build an App Store for AI agents"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "didnt facebook microsoft overpay sold soon swore then",
-      "title": "Microsoft swore it didn\u2019t overpay for Facebook, then sold too soon"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "artwork days engineering five generative heres moma shipped",
-      "title": "I shipped a generative artwork at MoMA in five days. Here's the engineering."
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "exams google looped math models proofs qwen qwen435ba3b reliability",
-      "title": "Qwen4-35B-A3B: Looped Qwen Models, Google Reliability Exams, and New Math Proofs"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "agent fits free server tells tool which",
-      "title": "A free API and MCP server that tells your agent which AI tool fits the job"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "explorers first invitation limits states system",
-      "title": "An invitation to the first explorers: a system that states its own limits"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "eisenkot expected formed government israels vote week",
-      "title": "Israel's Eisenkot says he's formed a government, vote expected this week"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "2026 comparison complete generators guide voice",
-      "title": "AI Voice Generators in 2026: Complete Comparison Guide"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "budget corrected fifth goes proposal",
-      "title": "Day 48: a fifth proposal goes out, and a corrected budget"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "content creators elevenlabs production scale video",
-      "title": "How Content Creators Use ElevenLabs to Scale Video Production"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "2027 best changing cloning copying tools winning",
-      "title": "Best Ad Cloning Tools for 2027: How Copying Winning Ads Is Changing"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "error filter handling reduce",
-      "title": "What are the filter / map / reduce of error handling?"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "human last release sqlite",
-      "title": "The Last Human Release of SQLite"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "core generations hyperthreading intel multiple",
-      "title": "Intel Hyper-Threading bug in multiple Core CPU generations"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "2028s khanna presidential prospect thirstiest",
-      "title": "2028's thirstiest presidential prospect: Ro Khanna"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "china chip curbs likely widen",
-      "title": "China AI Gap With US Likely to Widen on New Chip Curbs, BI Says"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "chip come coming during howard likely lutnicks senate smuggling testimony topics",
-      "title": "3 topics likely to come up during Howard Lutnick's coming Senate testimony on chip smuggling"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "adults childfree children essential hearing heres keep raise takes think village",
-      "title": "I keep hearing that it takes a village to raise children. Here's why I think childfree adults are essential."
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "case engineering systems",
-      "title": "The Case for AI Systems Engineering"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "agent agents arc53docsgpt assistants builder builtin deep enterprise platform private resea search",
-      "title": "arc53/DocsGPT: Private AI platform for agents, assistants and enterprise search. Built-in Agent Builder, Deep resea"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "interoperability learning machine onnxonnx open standard",
-      "title": "onnx/onnx: Open standard for machine learning interoperability"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "generation interactive multimodal reverse selfdistillation synthesis visual website webvibe",
-      "title": "WebVibe: Multimodal Interactive Website Generation via Reverse Synthesis and Visual Self-Distillation"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "coding design domaindriven fails multiagent without",
-      "title": "Why Multi-Agent AI Coding Fails Without Domain-Driven Design"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "agentic commerce community open outside papers zenodo",
-      "title": "The Agentic Commerce community on Zenodo is open to outside papers"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "avatar fixes heygen like looks move person script stiff",
-      "title": "Your HeyGen Avatar 6 Looks Stiff: The Script Fixes That Make It Move Like a Person"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "actually calls code testing",
-      "title": "Testing code that calls an LLM: yes, you actually can"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "conditioning contactguided decoding gcmotion granularityaware streaming texttomotion",
-      "title": "GC-Motion: Streaming Text-to-Motion with Granularity-Aware Conditioning and Contact-Guided Decoding"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "cospeech generation interactive interleaving intermo motion speechmotion streaming",
-      "title": "InterMo: Streaming Interactive Co-Speech Motion Generation via Speech-Motion Interleaving"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "alignment bidirectional exechmr human motion recovery robotexecutable transitionaware",
-      "title": "ExecHMR: Transition-Aware Recovery of Robot-Executable Human Motion with Bidirectional Alignment"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "effect executable inverse recovering text trees video",
-      "title": "Inverse VFX: Recovering Executable Effect Trees from Text and Video"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "extremeview proxy proxycam representation reshooting video",
-      "title": "ProxyCam: Extreme-View Video Reshooting with Proxy Representation"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "back craig federighi fundamentally pushed rebuilding",
-      "title": "Craig Federighi Has 'Pushed Back' on 'Fundamentally Rebuilding iOS'"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "2026 french kids podcast teach",
-      "title": "French out, AI in? What to teach kids in 2026 \u2013 podcast"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "billion expires lockup moore rise shares threads",
-      "title": "Moore Threads Shares Rise as Lockup of $1.2 Billion IPO Expires"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "advance announcement billion buyback kioxia shares",
-      "title": "Kioxia Shares Advance After $14 Billion Buyback Announcement"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "agent baseball leading next sports there year",
-      "title": "A Leading Sports Agent Says There Will Be No Baseball Next Year"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "broken business every flow logic request valid vulnerability",
-      "title": "Business Logic Vulnerability: Every Request Valid, Flow Broken"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "first never reaching tired tutors villages",
-      "title": "AI Tutors That Never Get Tired Are Reaching Villages First"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "boundaries giving needs permission physical safety",
-      "title": "Giving AI Permission to Act: Why Physical AI Needs Safety Boundaries"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "boring entitlements handlers ledger nextjs route saas streaming stripe usage",
-      "title": "The Boring 90% of an AI SaaS in Next.js: Streaming Route Handlers, a Usage Ledger, and Stripe Entitlements"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "budget developer images quickstart",
-      "title": "Budget the Images in a Developer Quickstart"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "accounts cost disposable matrix monthly payasyougo practical risk subscriptions",
-      "title": "Pay-as-You-Go API vs. Monthly AI Subscriptions vs. Disposable Accounts: A Practical Cost & Risk Matrix"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "ball jump presidential primary",
-      "title": "Why the GOP presidential primary is a \"jump ball\""
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "2026 2028 clues midterm offer strategies",
-      "title": "2026 midterm ads offer clues to 2028 strategies"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "2026 geekwire most popular review stories week",
-      "title": "Week in Review: Most popular stories on GeekWire for the week of Nov. 29, 2026"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "before grilled howard lutnick senate testifies things",
-      "title": "3 things Howard Lutnick could be grilled on when he testifies before the Senate"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "battery cyberattack energy global output suspends",
-      "title": "LG Energy Suspends Global Battery Output After Cyberattack"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "banking major mobile outage restores services stanchart",
-      "title": "StanChart Restores Mobile Banking Services After Major Outage"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "2009 concerns credit highest hits openai risk since softbank",
-      "title": "SoftBank Credit Risk Hits Highest Since 2009 on OpenAI Concerns"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "confront deepens huang nvidias questions scandal",
-      "title": "Nvidia\u2019s Huang to Confront More Questions as Scandal Deepens"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "japan markets pulse rally slips stocks",
-      "title": "Japan Stocks to Rally on AI as Yen Slips More: Markets Pulse"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "center data partners push speed taps",
-      "title": "NTT Taps JV Partners to Speed Up Data Center Push"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "anthropic cryptography internet openai weaknesses",
-      "title": "OpenAI and Anthropic found \u2018weaknesses\u2019 in internet cryptography"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "believe blanche broke doesnt huang jensen nvidia todd",
-      "title": "AG Todd Blanche says he doesn't believe Nvidia or Jensen Huang broke the law"
-    },
-    {
-      "date": "2026-12-06",
-      "fingerprint": "committed crime evidence huang nvidia",
-      "title": "DOJ Says No Evidence Huang, Nvidia Committed Crime"
-    },
-    {
       "date": "2026-12-07",
       "fingerprint": "blockbuster merger spacex talks tesla",
       "title": "Tesla and SpaceX end talks over blockbuster merger"
@@ -9454,6 +8719,186 @@
       "date": "2026-12-13",
       "fingerprint": "airpods amazon case charging gone hits price update wireless",
       "title": "AirPods 5 With Wireless Charging Case Hits $104 Low Price on Amazon [Update: Gone]"
+    },
+    {
+      "date": "2026-12-13",
+      "fingerprint": "2026 neurips outstanding papers research",
+      "title": "16 Outstanding Research Papers from NeurIPS 2026"
+    },
+    {
+      "date": "2026-12-13",
+      "fingerprint": "biggest claude request safety users",
+      "title": "Claude users\u2019 biggest request is AI safety"
+    },
+    {
+      "date": "2026-12-13",
+      "fingerprint": "agent agents arc53docsgpt assistants builder builtin deep enterprise platform private resea search",
+      "title": "arc53/DocsGPT: Private AI platform for agents, assistants and enterprise search. Built-in Agent Builder, Deep resea"
+    },
+    {
+      "date": "2026-12-13",
+      "fingerprint": "interoperability learning machine onnxonnx open standard",
+      "title": "onnx/onnx: Open standard for machine learning interoperability"
+    },
+    {
+      "date": "2026-12-13",
+      "fingerprint": "models openweight took traffic",
+      "title": "\ud83d\ude3a Open-weight models took 62% of AI traffic"
+    },
+    {
+      "date": "2026-12-13",
+      "fingerprint": "2026 agent cost minute openai retell vapi voice",
+      "title": "AI Voice Agent Cost Per Minute (2026): Vapi, Retell & OpenAI"
+    },
+    {
+      "date": "2026-12-13",
+      "fingerprint": "applications change molmo outputs spatial visionlanguage",
+      "title": "Molmo 3: What Spatial Outputs Change for Vision-Language Applications"
+    },
+    {
+      "date": "2026-12-13",
+      "fingerprint": "browser calculator cost free grader launch tools vibecoded voice",
+      "title": "2 Free Browser Tools: Vibe-Coded Launch Grader & AI Voice Cost Calculator"
+    },
+    {
+      "date": "2026-12-13",
+      "fingerprint": "agent billing designing idempotent nonidempotent results retry safely tool",
+      "title": "Idempotent results, non-idempotent billing: designing an MCP tool an agent can retry safely"
+    },
+    {
+      "date": "2026-12-13",
+      "fingerprint": "keyring like server treat",
+      "title": "Your MCP server is a keyring now, treat it like one"
+    },
+    {
+      "date": "2026-12-13",
+      "fingerprint": "backend dead full issue python text trending weekly",
+      "title": "Python Trending Weekly #179 (with Issue 129 full text): Python on the Backend is Dead"
+    },
+    {
+      "date": "2026-12-13",
+      "fingerprint": "chatgpt cited claude english plain websites",
+      "title": "AI SEO in plain English: how websites get cited by ChatGPT and Claude"
+    },
+    {
+      "date": "2026-12-13",
+      "fingerprint": "9to5mac concept overtime proof",
+      "title": "9to5Mac Overtime 094: A proof of concept"
+    },
+    {
+      "date": "2026-12-13",
+      "fingerprint": "assets bets family infrastructure office premjis tycoon",
+      "title": "Tycoon Premji\u2019s Family Office Bets on Infrastructure Assets"
+    },
+    {
+      "date": "2026-12-13",
+      "fingerprint": "conversions once platforms",
+      "title": "One Conversions API for 11 Ad Platforms at Once"
+    },
+    {
+      "date": "2026-12-13",
+      "fingerprint": "audits china cmmm data dtmm governance manufacturing maturity passing theatre turning without",
+      "title": "Passing China Manufacturing AI Maturity Audits (DTMM & CMMM) Without Turning Data Governance Into Theatre"
+    },
+    {
+      "date": "2026-12-13",
+      "fingerprint": "code google responses sheets typeform zapier",
+      "title": "Log Typeform Responses to Google Sheets with Zapier (No Code)"
+    },
+    {
+      "date": "2026-12-13",
+      "fingerprint": "decentralize needs rust",
+      "title": "Rust needs to decentralize"
+    },
+    {
+      "date": "2026-12-13",
+      "fingerprint": "automatically interfaces launchd macos starting wireguard",
+      "title": "Starting WireGuard Interfaces Automatically with Launchd on macOS"
+    },
+    {
+      "date": "2026-12-13",
+      "fingerprint": "rewrite still syncmap worth xsyncmap",
+      "title": "Is xsync.Map Still Worth It After Go's sync.Map Rewrite?"
+    },
+    {
+      "date": "2026-12-13",
+      "fingerprint": "painterengine",
+      "title": "PainterEngine"
+    },
+    {
+      "date": "2026-12-13",
+      "fingerprint": "2025 cool doritos filed incident lawsuit ranch",
+      "title": "Lawsuit Filed Over 2025 Cool Ranch Doritos AI Incident"
+    },
+    {
+      "date": "2026-12-13",
+      "fingerprint": "2028 inside looms presidential rubios tease",
+      "title": "Inside Rubio's presidential tease as 2028 looms"
+    },
+    {
+      "date": "2026-12-13",
+      "fingerprint": "2028 campaigns centers data dems dont unions warn weighing",
+      "title": "Unions warn Dems weighing 2028 campaigns: Don't ban data centers"
+    },
+    {
+      "date": "2026-12-13",
+      "fingerprint": "beshear campaign expected hiring scoop starts",
+      "title": "Scoop: Beshear starts hiring for expected '28 campaign"
+    },
+    {
+      "date": "2026-12-13",
+      "fingerprint": "cautionary changes flameout industry jobs legendary microsoft sees tale tech",
+      "title": "As AI changes jobs, Microsoft sees a cautionary tale in a legendary tech industry flameout"
+    },
+    {
+      "date": "2026-12-13",
+      "fingerprint": "arrive cyberattacks deliver giants leaders solution urged world",
+      "title": "AI giants urged to deliver cyber-attacks \u2018solution\u2019 as world leaders arrive for G20"
+    },
+    {
+      "date": "2026-12-13",
+      "fingerprint": "australia cyberassault escalates hack leaks origin",
+      "title": "Australia Cyberassault Escalates With Origin Hack, Leaks"
+    },
+    {
+      "date": "2026-12-13",
+      "fingerprint": "cools demand doubts growth lift trade treasury",
+      "title": "AI Trade Doubts Lift Treasury Demand as Growth Cools"
+    },
+    {
+      "date": "2026-12-13",
+      "fingerprint": "changing comcast name peacock service streaming weighs",
+      "title": "Comcast Weighs Changing Name Of Its Peacock Streaming Service"
+    },
+    {
+      "date": "2026-12-13",
+      "fingerprint": "1bill breach cyber energy investigates origin subsidiary",
+      "title": "Origin Energy Investigates Cyber Breach at 1Bill Subsidiary"
+    },
+    {
+      "date": "2026-12-13",
+      "fingerprint": "200bn chipbacked deals debt surpass",
+      "title": "Chip-backed AI debt deals surpass $200bn"
+    },
+    {
+      "date": "2026-12-13",
+      "fingerprint": "christmas getting grinch married still tree",
+      "title": "I married a Grinch. I'm still getting a big Christmas tree."
+    },
+    {
+      "date": "2026-12-13",
+      "fingerprint": "center humanity intellectual longer terence universe",
+      "title": "Terence Tao says humanity is no longer the center of the intellectual universe"
+    },
+    {
+      "date": "2026-12-13",
+      "fingerprint": "2026 geekwire most popular review stories week",
+      "title": "Week in Review: Most popular stories on GeekWire for the week of Dec. 6, 2026"
+    },
+    {
+      "date": "2026-12-13",
+      "fingerprint": "attention china crash faces risk",
+      "title": "AI Crash Risk Gets Xi\u2019s Attention as China Faces Off With US"
     }
   ]
 }
