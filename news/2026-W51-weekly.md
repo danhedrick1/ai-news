@@ -2,13 +2,13 @@
 
 # theba.sh weekly - Dec 14 - Dec 20, 2026
 
-*7 daily digests · 152 distinct stories after dedupe*
+*7 daily digests · 158 distinct stories after dedupe*
 
 ---
 
 ## Week in One Screen
 
-This recap indexes Dec 14 through Dec 20, 2026. 7 daily issues contributed 266 headlines and quick hits. After deduplication, 152 distinct stories remain, grouped by topic below. The writeups live on the linked daily issues; this page is the map.
+This recap indexes Dec 14 through Dec 20, 2026. 7 daily issues contributed 266 headlines and quick hits. After deduplication, 158 distinct stories remain, grouped by topic below. The writeups live on the linked daily issues; this page is the map.
 
 ## Biggest Shifts
 
@@ -24,12 +24,6 @@ Grouped from 3 daily issues.
 
 **Source trail:** [Monday](https://theba.sh/2026-12-14), [Tuesday](https://theba.sh/2026-12-15), [Wednesday](https://theba.sh/2026-12-16)
 
-### Anthropic Is Offering $100 Million to Find Out If Claude Is Right About Biology
-
-Grouped from 2 daily issues.
-
-**Source trail:** [Thursday](https://theba.sh/2026-12-17), [Sunday](https://theba.sh/2026-12-20)
-
 ### Anthropic wants to pace AI development. Wall Street is betting on acceleration.
 
 Grouped from 2 daily issues.
@@ -42,11 +36,17 @@ Grouped from 2 daily issues.
 
 **Source trail:** [Tuesday](https://theba.sh/2026-12-15), [Wednesday](https://theba.sh/2026-12-16)
 
-### Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?
+### Mistral 5 Nano and Flash Promise Powerful AI at Lower Costs
 
 Grouped from 2 daily issues.
 
 **Source trail:** [Saturday](https://theba.sh/2026-12-19), [Sunday](https://theba.sh/2026-12-20)
+
+### The Download: The internet’s bot takeover and introducing AI @ Work
+
+Grouped from 2 daily issues.
+
+**Source trail:** [Wednesday](https://theba.sh/2026-12-16), [Thursday](https://theba.sh/2026-12-17)
 
 ## By Topic
 
@@ -82,6 +82,10 @@ Grouped from 2 daily issues.
 - **[Amazon tells New Yorkers that 5,000 people 'will lose their jobs' if Mamdani-backed delivery bill…** — [Tuesday](https://theba.sh/2026-12-15) · also Wednesday
 - **[SCOTUS takes up Trump's bid to overturn E. Jean Carroll defamation judgment](https://www.axios.com/2026/12/16/supreme-court-trump-e-jean-carroll-appeal)** — [Wednesday](https://theba.sh/2026-12-16)
 - **[Google scraps plan to force schools to allow AI summaries to use search](https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc)** — [Wednesday](https://theba.sh/2026-12-16)
+
+**Controversy**
+
+- **Lack of Observed Active Damage From AI Misalignment Is Not Evidence of Lower Future Risk from Misalignment** — [Sunday](https://theba.sh/2026-12-20)
 
 **Builder notes**
 
@@ -158,11 +162,11 @@ Grouped from 2 daily issues.
 
 ### Sunday, Dec 20
 
-- Building RAG chatbots and AI agents that answer from your own documents: a practical architecture
-- TuxNest Desktop: India’s First Local Agentic AI Harness for Small LLMs
-- Launch HN: TeamOut (YC W22) – AI agent for planning company retreats
-- Mistral 5 Nano and Flash Promise Powerful AI at Lower Costs
-- AI Token Cost Management: How to Track and Control LLM Spend Across Bedrock, Azure OpenAI, and Vertex AI
+- Lack of Observed Active Damage From AI Misalignment Is Not Evidence of Lower Future Risk from Misalignment
+- Trying to Avoid RSI and Misalignment
+- State Attorneys General Sue to Halt AI R&D
+- Is there an unlimited Claude API subscription I can share across all my tools? No, so split one daily quota
+- Why Engineering Fundamentals Beat Model Hype in 2026—and Why 2027 Belongs to Builders
 
 [Open the daily issue](https://theba.sh/2026-12-20)
 
@@ -172,12 +176,12 @@ These stories showed up on more than one day:
 
 - **Launch HN: TeamOut (YC W22) – AI agent for planning company retreats** — Tuesday, Friday, Saturday, Sunday
 - **Everything That Happened in AI Today (Tuesday, December 15, 2026)** — Monday, Tuesday, Wednesday
-- **Anthropic Is Offering $100 Million to Find Out If Claude Is Right About Biology** — Thursday, Sunday
 - **Anthropic wants to pace AI development. Wall Street is betting on acceleration.** — Friday, Saturday
 - **Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation** — Tuesday, Wednesday
-- **Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?** — Saturday, Sunday
-- **Launch HN: Cyberdesk (YC S25) – Automate Windows legacy desktop apps** — Saturday, Sunday
 - **Mistral 5 Nano and Flash Promise Powerful AI at Lower Costs** — Saturday, Sunday
+- **The Download: The internet’s bot takeover and introducing AI @ Work** — Wednesday, Thursday
+- **😺 OpenAI's new Skydive runs your Mac** — Tuesday, Wednesday
+- **[f/prompts.chat: f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and op](https://github.com/f/prompts.chat)** — Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday
 
 ---
 
