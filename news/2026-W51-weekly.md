@@ -2,13 +2,13 @@
 
 # theba.sh weekly - Dec 14 - Dec 20, 2026
 
-*7 daily digests · 158 distinct stories after dedupe*
+*7 daily digests · 159 distinct stories after dedupe*
 
 ---
 
 ## Week in One Screen
 
-This recap indexes Dec 14 through Dec 20, 2026. 7 daily issues contributed 266 headlines and quick hits. After deduplication, 158 distinct stories remain, grouped by topic below. The writeups live on the linked daily issues; this page is the map.
+This recap indexes Dec 14 through Dec 20, 2026. 7 daily issues contributed 266 headlines and quick hits. After deduplication, 159 distinct stories remain, grouped by topic below. The writeups live on the linked daily issues; this page is the map.
 
 ## Biggest Shifts
 
@@ -82,10 +82,6 @@ Grouped from 2 daily issues.
 - **[Amazon tells New Yorkers that 5,000 people 'will lose their jobs' if Mamdani-backed delivery bill…** — [Tuesday](https://theba.sh/2026-12-15) · also Wednesday
 - **[SCOTUS takes up Trump's bid to overturn E. Jean Carroll defamation judgment](https://www.axios.com/2026/12/16/supreme-court-trump-e-jean-carroll-appeal)** — [Wednesday](https://theba.sh/2026-12-16)
 - **[Google scraps plan to force schools to allow AI summaries to use search](https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc)** — [Wednesday](https://theba.sh/2026-12-16)
-
-**Controversy**
-
-- **Lack of Observed Active Damage From AI Misalignment Is Not Evidence of Lower Future Risk from Misalignment** — [Sunday](https://theba.sh/2026-12-20)
 
 **Builder notes**
 
@@ -162,11 +158,11 @@ Grouped from 2 daily issues.
 
 ### Sunday, Dec 20
 
-- Lack of Observed Active Damage From AI Misalignment Is Not Evidence of Lower Future Risk from Misalignment
-- Trying to Avoid RSI and Misalignment
-- State Attorneys General Sue to Halt AI R&D
-- Is there an unlimited Claude API subscription I can share across all my tools? No, so split one daily quota
-- Why Engineering Fundamentals Beat Model Hype in 2026—and Why 2027 Belongs to Builders
+- Is the new model better for your work? Here is how to check*
+- 😺 Your AI coworker is getting faster
+- Gigawatt Confusion — Episode 3/3
+- Launch HN: TeamOut (YC W22) – AI agent for planning company retreats
+- Mistral 5 Nano and Flash Promise Powerful AI at Lower Costs
 
 [Open the daily issue](https://theba.sh/2026-12-20)
 
