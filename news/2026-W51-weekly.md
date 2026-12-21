@@ -2,15 +2,21 @@
 
 # theba.sh weekly - Dec 14 - Dec 20, 2026
 
-*7 daily digests · 159 distinct stories after dedupe*
+*7 daily digests · 156 distinct stories after dedupe*
 
 ---
 
 ## Week in One Screen
 
-This recap indexes Dec 14 through Dec 20, 2026. 7 daily issues contributed 266 headlines and quick hits. After deduplication, 159 distinct stories remain, grouped by topic below. The writeups live on the linked daily issues; this page is the map.
+This recap indexes Dec 14 through Dec 20, 2026. 7 daily issues contributed 266 headlines and quick hits. After deduplication, 156 distinct stories remain, grouped by topic below. The writeups live on the linked daily issues; this page is the map.
 
 ## Biggest Shifts
+
+### Everything That Happened in AI Today (Tuesday, December 15, 2026)
+
+Grouped from 4 daily issues.
+
+**Source trail:** [Monday](https://theba.sh/2026-12-14), [Tuesday](https://theba.sh/2026-12-15), [Wednesday](https://theba.sh/2026-12-16), [Sunday](https://theba.sh/2026-12-20)
 
 ### Launch HN: TeamOut (YC W22) – AI agent for planning company retreats
 
@@ -18,11 +24,11 @@ Grouped from 4 daily issues.
 
 **Source trail:** [Tuesday](https://theba.sh/2026-12-15), [Friday](https://theba.sh/2026-12-18), [Saturday](https://theba.sh/2026-12-19), [Sunday](https://theba.sh/2026-12-20)
 
-### Everything That Happened in AI Today (Tuesday, December 15, 2026)
+### Anthropic Is Offering $100 Million to Find Out If Claude Is Right About Biology
 
-Grouped from 3 daily issues.
+Grouped from 2 daily issues.
 
-**Source trail:** [Monday](https://theba.sh/2026-12-14), [Tuesday](https://theba.sh/2026-12-15), [Wednesday](https://theba.sh/2026-12-16)
+**Source trail:** [Thursday](https://theba.sh/2026-12-17), [Sunday](https://theba.sh/2026-12-20)
 
 ### Anthropic wants to pace AI development. Wall Street is betting on acceleration.
 
@@ -36,17 +42,11 @@ Grouped from 2 daily issues.
 
 **Source trail:** [Tuesday](https://theba.sh/2026-12-15), [Wednesday](https://theba.sh/2026-12-16)
 
-### Mistral 5 Nano and Flash Promise Powerful AI at Lower Costs
+### Launch HN: Cyberdesk (YC S25) – Automate Windows legacy desktop apps
 
 Grouped from 2 daily issues.
 
 **Source trail:** [Saturday](https://theba.sh/2026-12-19), [Sunday](https://theba.sh/2026-12-20)
-
-### The Download: The internet’s bot takeover and introducing AI @ Work
-
-Grouped from 2 daily issues.
-
-**Source trail:** [Wednesday](https://theba.sh/2026-12-16), [Thursday](https://theba.sh/2026-12-17)
 
 ## By Topic
 
@@ -58,7 +58,7 @@ Grouped from 2 daily issues.
 - **[Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs](https://huggingface.co/papers/2612.02471)** — [Monday](https://theba.sh/2026-12-14)
 - **[Self-Awareness in Frontier Language Models](https://huggingface.co/papers/2612.18003)** — [Monday](https://theba.sh/2026-12-14)
 - **[mlflow/mlflow: The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all](https://github.com/mlflow/mlflow)** — [Monday](https://theba.sh/2026-12-14) · also Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday
-- **[Lightning-AI/pytorch-lightning: Pretrain, finetune ANY AI model of ANY size on 1 or 10,000+ GPUs with zero code…** — [Monday](https://theba.sh/2026-12-14) · also Tuesday, Friday, Saturday, Sunday
+- **[Lightning-AI/pytorch-lightning: Pretrain, finetune ANY AI model of ANY size on 1 or 10,000+ GPUs with zero code…** — [Monday](https://theba.sh/2026-12-14) · also Tuesday, Friday, Saturday
 - **[The Pulse: Anthropic & Microsoft teaming up to stop capable open models?](https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft)** — [Monday](https://theba.sh/2026-12-14) · also Tuesday, Wednesday
 
 **Funding and deals**
@@ -158,11 +158,11 @@ Grouped from 2 daily issues.
 
 ### Sunday, Dec 20
 
-- Is the new model better for your work? Here is how to check*
-- 😺 Your AI coworker is getting faster
-- Gigawatt Confusion — Episode 3/3
+- 16 KV Cache Compression Methods for Long-Context LLMs (2019–2026)
+- Embedding an Explicit Tool-Calling Agent Loop in Go (Without Framework Magic)
 - Launch HN: TeamOut (YC W22) – AI agent for planning company retreats
 - Mistral 5 Nano and Flash Promise Powerful AI at Lower Costs
+- AI EVe — Alpine Gold: A.EV GT Sedan & Hyper-SUV GT on an alpine snow pass at golden hour (A.com EV, pre-production)
 
 [Open the daily issue](https://theba.sh/2026-12-20)
 
@@ -170,14 +170,14 @@ Grouped from 2 daily issues.
 
 These stories showed up on more than one day:
 
+- **Everything That Happened in AI Today (Tuesday, December 15, 2026)** — Monday, Tuesday, Wednesday, Sunday
 - **Launch HN: TeamOut (YC W22) – AI agent for planning company retreats** — Tuesday, Friday, Saturday, Sunday
-- **Everything That Happened in AI Today (Tuesday, December 15, 2026)** — Monday, Tuesday, Wednesday
+- **Anthropic Is Offering $100 Million to Find Out If Claude Is Right About Biology** — Thursday, Sunday
 - **Anthropic wants to pace AI development. Wall Street is betting on acceleration.** — Friday, Saturday
 - **Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation** — Tuesday, Wednesday
+- **Launch HN: Cyberdesk (YC S25) – Automate Windows legacy desktop apps** — Saturday, Sunday
 - **Mistral 5 Nano and Flash Promise Powerful AI at Lower Costs** — Saturday, Sunday
-- **The Download: The internet’s bot takeover and introducing AI @ Work** — Wednesday, Thursday
-- **😺 OpenAI's new Skydive runs your Mac** — Tuesday, Wednesday
-- **[f/prompts.chat: f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and op](https://github.com/f/prompts.chat)** — Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday
+- **The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology** — Saturday, Sunday
 
 ---
 
