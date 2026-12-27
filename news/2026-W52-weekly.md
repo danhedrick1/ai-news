@@ -2,13 +2,13 @@
 
 # theba.sh weekly - Dec 21 - Dec 27, 2026
 
-*7 daily digests · 146 distinct stories after dedupe*
+*7 daily digests · 147 distinct stories after dedupe*
 
 ---
 
 ## Week in One Screen
 
-This recap indexes Dec 21 through Dec 27, 2026. 7 daily issues contributed 266 headlines and quick hits. After deduplication, 146 distinct stories remain, grouped by topic below. The writeups live on the linked daily issues; this page is the map.
+This recap indexes Dec 21 through Dec 27, 2026. 7 daily issues contributed 266 headlines and quick hits. After deduplication, 147 distinct stories remain, grouped by topic below. The writeups live on the linked daily issues; this page is the map.
 
 ## Biggest Shifts
 
@@ -18,17 +18,17 @@ Grouped from 7 daily issues.
 
 **Source trail:** [Monday](https://theba.sh/2026-12-21), [Tuesday](https://theba.sh/2026-12-22), [Wednesday](https://theba.sh/2026-12-23), [Thursday](https://theba.sh/2026-12-24), [Friday](https://theba.sh/2026-12-25), [Saturday](https://theba.sh/2026-12-26), [Sunday](https://theba.sh/2026-12-27)
 
+### Launch HN: TeamOut (YC W22) – AI agent for planning company retreats
+
+Grouped from 5 daily issues.
+
+**Source trail:** [Tuesday](https://theba.sh/2026-12-22), [Wednesday](https://theba.sh/2026-12-23), [Thursday](https://theba.sh/2026-12-24), [Saturday](https://theba.sh/2026-12-26), [Sunday](https://theba.sh/2026-12-27)
+
 ### The Pragmatic Engineer in 2026
 
 Grouped from 5 daily issues.
 
 **Source trail:** [Wednesday](https://theba.sh/2026-12-23), [Thursday](https://theba.sh/2026-12-24), [Friday](https://theba.sh/2026-12-25), [Saturday](https://theba.sh/2026-12-26), [Sunday](https://theba.sh/2026-12-27)
-
-### Launch HN: TeamOut (YC W22) – AI agent for planning company retreats
-
-Grouped from 4 daily issues.
-
-**Source trail:** [Tuesday](https://theba.sh/2026-12-22), [Wednesday](https://theba.sh/2026-12-23), [Thursday](https://theba.sh/2026-12-24), [Saturday](https://theba.sh/2026-12-26)
 
 ### #10. Your Agents Are Self-Improving. Is Your Company?
 
@@ -80,7 +80,7 @@ Grouped from 2 daily issues.
 - **[Trump May Veto Unanimously-Passed AI Chip Export Control Bill, Because That Worked With the Epstein Files…** — [Wednesday](https://theba.sh/2026-12-23)
 - **[FTC asks judge to throw out Amazon’s ‘customer trust’ defense before antitrust…** — [Thursday](https://theba.sh/2026-12-24)
 - **[Bill and Fred’s excellent app adventure: 77-year-old uses AI to connect his senior living…** — [Thursday](https://theba.sh/2026-12-24)
-- **[Congress "literally can't keep up" with all the AI bills](https://www.axios.com/2026/12/26/ai-congress-microsoft-copilot-claude-chatgpt)** — [Saturday](https://theba.sh/2026-12-26) · also Sunday
+- **[Congress "literally can't keep up" with all the AI bills](https://www.axios.com/2026/12/26/ai-congress-microsoft-copilot-claude-chatgpt)** — [Saturday](https://theba.sh/2026-12-26)
 
 **Controversy**
 
@@ -163,11 +163,11 @@ Grouped from 2 daily issues.
 
 ### Sunday, Dec 27
 
+- Dedicated cryptanalysis safeguards for Gemini
+- [AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy
 - The Pragmatic Engineer in 2026
 - How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator
-- Updating one WordPress plugin from an AI client: approval doesn't lock the version
-- Enterprise RAG Runs on High-Quality AI Token Consistency
-- Tech leaders and CEOs' parenting advice on screen time, chores, and AI
+- MIT Technology Review’s most popular stories of 2026
 
 [Open the daily issue](https://theba.sh/2026-12-27)
 
@@ -176,13 +176,13 @@ Grouped from 2 daily issues.
 These stories showed up on more than one day:
 
 - **How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator** — Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday
+- **Launch HN: TeamOut (YC W22) – AI agent for planning company retreats** — Tuesday, Wednesday, Thursday, Saturday, Sunday
 - **The Pragmatic Engineer in 2026** — Wednesday, Thursday, Friday, Saturday, Sunday
-- **Launch HN: TeamOut (YC W22) – AI agent for planning company retreats** — Tuesday, Wednesday, Thursday, Saturday
 - **#10. Your Agents Are Self-Improving. Is Your Company?** — Monday, Tuesday, Wednesday
 - **Run Vision Language Models Locally on Apple Silicon with MLX-VLM** — Tuesday, Saturday, Sunday
 - **2026 was the year AI pace-quitting became a thing** — Friday, Saturday
 - **[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy** — Friday, Sunday
-- **Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO** — Saturday, Sunday
+- **METR at Anthropic: The Control Report** — Friday, Sunday
 
 ---
 
