@@ -2,13 +2,13 @@
 
 # theba.sh weekly - Dec 21 - Dec 27, 2026
 
-*7 daily digests · 147 distinct stories after dedupe*
+*7 daily digests · 151 distinct stories after dedupe*
 
 ---
 
 ## Week in One Screen
 
-This recap indexes Dec 21 through Dec 27, 2026. 7 daily issues contributed 266 headlines and quick hits. After deduplication, 147 distinct stories remain, grouped by topic below. The writeups live on the linked daily issues; this page is the map.
+This recap indexes Dec 21 through Dec 27, 2026. 7 daily issues contributed 266 headlines and quick hits. After deduplication, 151 distinct stories remain, grouped by topic below. The writeups live on the linked daily issues; this page is the map.
 
 ## Biggest Shifts
 
@@ -36,17 +36,17 @@ Grouped from 3 daily issues.
 
 **Source trail:** [Monday](https://theba.sh/2026-12-21), [Tuesday](https://theba.sh/2026-12-22), [Wednesday](https://theba.sh/2026-12-23)
 
-### Run Vision Language Models Locally on Apple Silicon with MLX-VLM
-
-Grouped from 3 daily issues.
-
-**Source trail:** [Tuesday](https://theba.sh/2026-12-22), [Saturday](https://theba.sh/2026-12-26), [Sunday](https://theba.sh/2026-12-27)
-
 ### 2026 was the year AI pace-quitting became a thing
 
 Grouped from 2 daily issues.
 
 **Source trail:** [Friday](https://theba.sh/2026-12-25), [Saturday](https://theba.sh/2026-12-26)
+
+### Let your coding agent read the datasheet
+
+Grouped from 2 daily issues.
+
+**Source trail:** [Friday](https://theba.sh/2026-12-25), [Sunday](https://theba.sh/2026-12-27)
 
 ## By Topic
 
@@ -59,7 +59,7 @@ Grouped from 2 daily issues.
 - **[Lightning-AI/pytorch-lightning: Pretrain, finetune ANY AI model of ANY size on 1 or 10,000+ GPUs with zero code…** — [Monday](https://theba.sh/2026-12-21) · also Tuesday, Friday, Saturday, Sunday
 - **[lutzroeder/netron: Visualizer for neural network, deep learning and machine learning models](https://github.com/lutzroeder/netron)** — [Monday](https://theba.sh/2026-12-21) · also Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday
 - **Tidy Byte Tools MCP with Claude Code: add small data tools and document tools** — [Tuesday](https://theba.sh/2026-12-22)
-- **Your API Doesn't Serve Humans Anymore. Agents Send 79% of the Traffic — and Your Pipeline Wasn't Built for Them (OpenRouter Stat** — [Tuesday](https://theba.sh/2026-12-22)
+- **Run Vision Language Models Locally on Apple Silicon with MLX-VLM** — [Tuesday](https://theba.sh/2026-12-22) · also Saturday
 
 **Funding and deals**
 
@@ -70,6 +70,7 @@ Grouped from 2 daily issues.
 - **[Anthropic Suffers Worst Two-Day Drop Since IPO as AI Sells…** — [Tuesday](https://theba.sh/2026-12-22)
 - **[Seattle biotech Sana raises $100M, gets FDA go-ahead to test one-time treatment for type 1…** — [Tuesday](https://theba.sh/2026-12-22)
 - **[Biotech company LeonaBio swaps CEOs and raises $81M ahead of key breast cancer trial…** — [Wednesday](https://theba.sh/2026-12-23)
+- **[Billionaire investor Michael Moritz says AI startups should expect a funding squeeze next…** — [Sunday](https://theba.sh/2026-12-27)
 
 **Policy**
 
@@ -85,8 +86,8 @@ Grouped from 2 daily issues.
 **Controversy**
 
 - **MCP Server Security Risks: A Pre-Install Checklist** — [Monday](https://theba.sh/2026-12-21)
-- **[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy** — [Friday](https://theba.sh/2026-12-25) · also Sunday
-- **[The year the big tech backlash got real](https://www.theguardian.com/technology/2026/dec/26/the-year-the-big-tech-backlash-got-real)** — [Saturday](https://theba.sh/2026-12-26) · also Sunday
+- **[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy** — [Friday](https://theba.sh/2026-12-25)
+- **[The year the big tech backlash got real](https://www.theguardian.com/technology/2026/dec/26/the-year-the-big-tech-backlash-got-real)** — [Saturday](https://theba.sh/2026-12-26)
 
 **Builder notes**
 
@@ -163,11 +164,11 @@ Grouped from 2 daily issues.
 
 ### Sunday, Dec 27
 
-- Dedicated cryptanalysis safeguards for Gemini
-- [AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy
+- 😺 Your first job might be managing AI
 - The Pragmatic Engineer in 2026
 - How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator
 - MIT Technology Review’s most popular stories of 2026
+- N.O.A: a self-hosted multi-agent studio built on OpenCode
 
 [Open the daily issue](https://theba.sh/2026-12-27)
 
@@ -179,10 +180,10 @@ These stories showed up on more than one day:
 - **Launch HN: TeamOut (YC W22) – AI agent for planning company retreats** — Tuesday, Wednesday, Thursday, Saturday, Sunday
 - **The Pragmatic Engineer in 2026** — Wednesday, Thursday, Friday, Saturday, Sunday
 - **#10. Your Agents Are Self-Improving. Is Your Company?** — Monday, Tuesday, Wednesday
-- **Run Vision Language Models Locally on Apple Silicon with MLX-VLM** — Tuesday, Saturday, Sunday
 - **2026 was the year AI pace-quitting became a thing** — Friday, Saturday
-- **[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy** — Friday, Sunday
-- **METR at Anthropic: The Control Report** — Friday, Sunday
+- **Let your coding agent read the datasheet** — Friday, Sunday
+- **Run Vision Language Models Locally on Apple Silicon with MLX-VLM** — Tuesday, Saturday
+- **[Hugging Face CEO Pushes Back as Senators Take Aim at Nvidia…** — Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday
 
 ---
 
