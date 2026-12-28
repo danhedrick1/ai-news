@@ -2,13 +2,13 @@
 
 # theba.sh weekly - Dec 21 - Dec 27, 2026
 
-*7 daily digests · 151 distinct stories after dedupe*
+*7 daily digests · 149 distinct stories after dedupe*
 
 ---
 
 ## Week in One Screen
 
-This recap indexes Dec 21 through Dec 27, 2026. 7 daily issues contributed 266 headlines and quick hits. After deduplication, 151 distinct stories remain, grouped by topic below. The writeups live on the linked daily issues; this page is the map.
+This recap indexes Dec 21 through Dec 27, 2026. 7 daily issues contributed 266 headlines and quick hits. After deduplication, 149 distinct stories remain, grouped by topic below. The writeups live on the linked daily issues; this page is the map.
 
 ## Biggest Shifts
 
@@ -42,11 +42,11 @@ Grouped from 2 daily issues.
 
 **Source trail:** [Friday](https://theba.sh/2026-12-25), [Saturday](https://theba.sh/2026-12-26)
 
-### Let your coding agent read the datasheet
+### Run Vision Language Models Locally on Apple Silicon with MLX-VLM
 
 Grouped from 2 daily issues.
 
-**Source trail:** [Friday](https://theba.sh/2026-12-25), [Sunday](https://theba.sh/2026-12-27)
+**Source trail:** [Tuesday](https://theba.sh/2026-12-22), [Saturday](https://theba.sh/2026-12-26)
 
 ## By Topic
 
@@ -59,7 +59,7 @@ Grouped from 2 daily issues.
 - **[Lightning-AI/pytorch-lightning: Pretrain, finetune ANY AI model of ANY size on 1 or 10,000+ GPUs with zero code…** — [Monday](https://theba.sh/2026-12-21) · also Tuesday, Friday, Saturday, Sunday
 - **[lutzroeder/netron: Visualizer for neural network, deep learning and machine learning models](https://github.com/lutzroeder/netron)** — [Monday](https://theba.sh/2026-12-21) · also Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday
 - **Tidy Byte Tools MCP with Claude Code: add small data tools and document tools** — [Tuesday](https://theba.sh/2026-12-22)
-- **Run Vision Language Models Locally on Apple Silicon with MLX-VLM** — [Tuesday](https://theba.sh/2026-12-22) · also Saturday
+- **Your API Doesn't Serve Humans Anymore. Agents Send 79% of the Traffic — and Your Pipeline Wasn't Built for Them (OpenRouter Stat** — [Tuesday](https://theba.sh/2026-12-22)
 
 **Funding and deals**
 
@@ -78,7 +78,7 @@ Grouped from 2 daily issues.
 - **[Apple asks court to pause discovery in OpenAI’s countersuit](https://9to5mac.com/2026/12/21/apple-asks-court-to-pause-discovery-in-openais-countersuit/)** — [Monday](https://theba.sh/2026-12-21)
 - **[Nilay Patel answers your questions about Bill Gates, Elon Musk, and…** — [Monday](https://theba.sh/2026-12-21) · also Tuesday
 - **[US House unanimously passes export-control bill in emphatic rebuke to Trump](https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips)** — [Monday](https://theba.sh/2026-12-21) · also Tuesday
-- **[Trump May Veto Unanimously-Passed AI Chip Export Control Bill, Because That Worked With the Epstein Files…** — [Wednesday](https://theba.sh/2026-12-23)
+- **[Trump May Veto Unanimously-Passed AI Chip Export Control Bill, Because That Worked With the Epstein Files…** — [Wednesday](https://theba.sh/2026-12-23) · also Sunday
 - **[FTC asks judge to throw out Amazon’s ‘customer trust’ defense before antitrust…** — [Thursday](https://theba.sh/2026-12-24)
 - **[Bill and Fred’s excellent app adventure: 77-year-old uses AI to connect his senior living…** — [Thursday](https://theba.sh/2026-12-24)
 - **[Congress "literally can't keep up" with all the AI bills](https://www.axios.com/2026/12/26/ai-congress-microsoft-copilot-claude-chatgpt)** — [Saturday](https://theba.sh/2026-12-26)
@@ -164,11 +164,11 @@ Grouped from 2 daily issues.
 
 ### Sunday, Dec 27
 
-- 😺 Your first job might be managing AI
+- 24 December AI Model Releases That Set the Stage for 2027
+- Dedicated cryptanalysis safeguards for Gemini
 - The Pragmatic Engineer in 2026
 - How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator
 - MIT Technology Review’s most popular stories of 2026
-- N.O.A: a self-hosted multi-agent studio built on OpenCode
 
 [Open the daily issue](https://theba.sh/2026-12-27)
 
@@ -181,9 +181,9 @@ These stories showed up on more than one day:
 - **The Pragmatic Engineer in 2026** — Wednesday, Thursday, Friday, Saturday, Sunday
 - **#10. Your Agents Are Self-Improving. Is Your Company?** — Monday, Tuesday, Wednesday
 - **2026 was the year AI pace-quitting became a thing** — Friday, Saturday
-- **Let your coding agent read the datasheet** — Friday, Sunday
 - **Run Vision Language Models Locally on Apple Silicon with MLX-VLM** — Tuesday, Saturday
 - **[Hugging Face CEO Pushes Back as Senators Take Aim at Nvidia…** — Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday
+- **[lutzroeder/netron: Visualizer for neural network, deep learning and machine learning models](https://github.com/lutzroeder/netron)** — Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday
 
 ---
 
