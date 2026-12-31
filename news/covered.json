@@ -1,1396 +1,6 @@
 {
   "stories": [
     {
-      "date": "2026-12-23",
-      "fingerprint": "agents built model training without",
-      "title": "\ud83d\ude3a 200 AI agents built a model without training it"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "agents computer exploring fullduplex interaction miniskydive opensource realtime",
-      "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "525case agentic benchmark cliniatlas evaluation full harness healthbench professional threearm",
-      "title": "Three-Arm Evaluation of the CliniAtlas Agentic Harness on the Full 525-Case HealthBench Professional Benchmark"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "astrophysicists first reveal stars techniques very",
-      "title": "This astrophysicist\u2019s techniques could reveal the very first stars"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "100m ainews companys data market",
-      "title": "[AINews] The $100M market for your company's data"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "evaluation evidence incident language large local model patientsafety pipeline preliminary prompts retrieval review rules",
-      "title": "From rules to prompts: a preliminary evaluation of a local large language model pipeline for evidence retrieval in patie"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "agents analyses coherent data diffraction expert languagemodel reconstruct trained xray",
-      "title": "Language-model agents trained on expert analyses reconstruct coherent X-ray diffraction data"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "evaluating financial finmas indirect injection multiagent prompt systems",
-      "title": "FinMAS: Evaluating Indirect Prompt Injection in Financial Multi-Agent Systems"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "actually coding github public reaches scanned text untrusted workflows",
-      "title": "I scanned 476 public AI coding workflows on GitHub \u2014 here is how untrusted text actually reaches run:"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "agents bottlenecks diagnosing games interactive perceptual rules thirdarc unknown",
-      "title": "THIRD-ARC: Diagnosing Perceptual Bottlenecks of LLM Agents in Interactive Games with Unknown Rules"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "features highresolution loss reconstructing reconstruction without",
-      "title": "RwR: Reconstructing High-Resolution Features without Reconstruction Loss"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "building competitive european five languages llms open villanova2",
-      "title": "Villanova2: Building Competitive Open LLMs for Five European Languages"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "beats binary check classifiers confidence model peer second selfassessed",
-      "title": "Peer Check: When a Second Model Beats Self-Assessed Confidence in Binary LLM Classifiers"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "accounts behavioral bots detecting labeled languageinformed platformneutral social supervision without",
-      "title": "Detecting Social Bots Without Labeled Bot Accounts: Platform-Neutral, Language-Informed Behavioral Supervision"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "interpretable learning mortality organsystem prediction preoperative representation",
-      "title": "Organ-System Representation Learning for Interpretable Pre-operative Mortality Prediction"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "agents autonomous computer construction csforge environments research science towards verifiable",
-      "title": "CSForge: Towards Autonomous Construction of Verifiable Environments for Computer Science Research Agents"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "agentic broad context data meaningful towards view",
-      "title": "Towards a Broad View on Meaningful Data Context for Agentic AI"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "flippy probabilistic programming pythonic",
-      "title": "FlipPy: Pythonic Probabilistic Programming"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "heavy inputs minimax model prevent selection separation shared slowing tails",
-      "title": "When Shared Inputs Prevent Heavy Tails from Slowing Model Selection: A Minimax Separation"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "agents benchmarking recursive robotuse ruaarena selfimprovement",
-      "title": "RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "data image learning medical medtrace reasoning reinforcement stepverifiable",
-      "title": "MedTrace: Step-Verifiable Data and Reinforcement Learning for Medical Image Reasoning"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "alike behavior crosslingual dissecting failures refusal safety",
-      "title": "Not All Safety Failures Are Alike: Dissecting Cross-Lingual Refusal Behavior"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "becoming efficiency evolution expert reasoner reasoning",
-      "title": "Is AI Becoming an Expert Reasoner? The Evolution of Reasoning Efficiency"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "concept discovery exact game ground solved tiaoqi truth validators",
-      "title": "TiaoQi: A Solved Game as Exact Ground Truth for Concept Discovery and Its Validators"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "conformal constrained control guarantees online optimization regret risk",
-      "title": "Online Conformal Risk Control with Regret Guarantees via Constrained Online Optimization"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "automatic aware constrained hamp hessian mixed precision resource systems",
-      "title": "HAMP: Hessian Aware Automatic Mixed Precision QAT for Resource Constrained AI Systems"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "agricultural arva deployment earthobservation evaluating foundation geographic models robustness",
-      "title": "ARVA: Evaluating Geographic Robustness in Earth-Observation Foundation Models for Agricultural Deployment"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "agents colocated copackagents memory phaseaware reclamation scheduling zeroswap",
-      "title": "CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "forecasting foundation hermes intraday model pretrained",
-      "title": "HERMES: A Pre-trained Foundation Model for Intraday Forecasting"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "attention caching demandkv learned serving sparse tiered",
-      "title": "DemandKV: Learned Sparse Attention with Tiered KV Caching for LLM Serving"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "agent assignment counterfactual credit ground trajectories truth",
-      "title": "Counterfactual Ground Truth for Credit Assignment in Agent Trajectories"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "close contactrich decentralized embodied encounters interaction learning multiagent policy",
-      "title": "Close encounters: decentralized multi-agent policy learning for contact-rich embodied interaction"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "attention camsistency consistent multitrajectory rerendering routing trainingfree video",
-      "title": "Camsistency: Consistent Multi-Trajectory Video Re-Rendering via Training-Free Attention Routing"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "knows model weights",
-      "title": "What the Weights Say and What the Model Knows"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "bullying contextaware cyberbullying detection does role",
-      "title": "It's Not Just Bullying, It's Who Does What: Context-aware Cyberbullying Role Detection"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "adaptive conversations enforcement minors policy risk safety selfharm toward",
-      "title": "Toward Adaptive Safety Policy Enforcement for Self-Harm Risk in Conversations with Minors"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "depends error follows form language model order repeated whether",
-      "title": "Whether a Language Model Follows a Repeated Error Depends on Its Form and Order"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "data diversify generation languages lowresource synthetic translate",
-      "title": "Diversify and Translate: On Synthetic Data Generation for Low-Resource Languages"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "intermediate models premises results rethinking turning world",
-      "title": "Rethinking World Models: Turning Intermediate Results into Premises"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "activity building pascalcoded representations signatures",
-      "title": "Building Activity Representations with Pascal-Coded Signatures"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "dynamic extending fusion kernel pytorch shapes",
-      "title": "Extending Kernel Fusion of Dynamic Shapes in PyTorch"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "auto encoders flows generative gradient iterated picard wasserstein",
-      "title": "Generative Auto Encoders via Picard Iterated Wasserstein Gradient Flows"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "learning network pricing problem warmstart",
-      "title": "Learning to Warm-Start the Network Pricing Problem"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "bounds confidence conservative different generalized operational profiles reliability softwarebased systems test",
-      "title": "Generalized conservative confidence bounds for the reliability of software-based systems with different operational and "
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "exploring graph graphinformed learning mlps tradeoff utilityverifiability",
-      "title": "Graph-Informed MLPs: Exploring the Utility-Verifiability Trade-off in Graph Learning"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "artificial future intelligence operational planning wargaming",
-      "title": "Artificial Intelligence in Wargaming and the Future of Operational Planning"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "advantage anomaly baseline classical collider detection does quantum survive tuning",
-      "title": "Does Quantum Advantage Survive Classical Baseline Tuning? ECG and Collider Anomaly Detection"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "aksara language learns model read script toba traditional",
-      "title": "TOBA Aksara: A Language Model Learns to Read Traditional Script"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "code language natural policies programmatic searching think",
-      "title": "Think in Language, Act in Code: Searching Programmatic Policies via Natural Language"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "arrow flow matching mechanisms reaction",
-      "title": "Arrow Flow Matching for Reaction Mechanisms"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "agent code compared correct lets prove rattle",
-      "title": "# Rattle lets my agent prove its code correct. Correct compared to what?"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "actually autonomous costs team",
-      "title": "What an Autonomous Dev Team Actually Costs"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "alert asked cant excuse forge judges nvidia openshell records reviewer security write",
-      "title": "The alert asked my AI security reviewer to forge its own excuse. With NVIDIA OpenShell, it can't write the records it ju"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "agent checks does memory really share sqlite three",
-      "title": "Does your AI agent really share memory? Three checks with SQLite"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "building lead outbound qualification telentir",
-      "title": "Building Outbound Lead Qualification with Telentir with Telentir"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "agents apis beats fixed giving media social tools wrapping",
-      "title": "Why Giving AI Agents 5 Fixed MCP Tools Beats Wrapping 10 Social Media APIs"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "consultants costs curbs mckinsey mindless soar spending",
-      "title": "McKinsey curbs \u2018mindless\u2019 AI spending by consultants as costs soar"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "context craft decision outweighs prompting situational support techniques",
-      "title": "Context, Not Craft: Situational Context Outweighs Prompting Techniques in LLM Decision Support"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "adaptive brain bridge expert graph identityguided language large learning models regional routing",
-      "title": "BRIDGE: Brain Regional Identity-Guided Expert Routing for Adaptive Graph Learning with Large Language Models"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "phone vibecodable",
-      "title": "This $99 phone has a vibe-codable OS"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "agents both face googles metas",
-      "title": "I Put Both Meta\u2019s and Google\u2019s AI Agents on My Face"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "breakthroughs clock encryptions scoop survival",
-      "title": "Scoop: New AI breakthroughs cut encryption's survival clock"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "china chips considering curbs earth export rare reportedly",
-      "title": "China reportedly considering rare earth export ban after US curbs on AI chips"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "asia developer europes eyes major panattoni push warehouse",
-      "title": "Europe\u2019s Top Warehouse Developer Panattoni Eyes Major Asia Push"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "fallout huang jensen know legal nvidia scandal",
-      "title": "Nvidia CEO Jensen Huang Scandal and the Legal Fallout: What to Know"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "character image limit prompts structure under",
-      "title": "How to Structure AI Image Prompts Under a Character Limit"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "blind edits image judges name prompt trend underspecified",
-      "title": "A Trend Name Is an Underspecified Prompt: 96 Image Edits, Two Blind Judges"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "base crossworld hearts studio turbo workflow zimage",
-      "title": "Z-Image Pro Studio: Two Hearts, One Workflow (Base x Turbo Cross-World)"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "amazons coding great inside reset",
-      "title": "Inside Amazon's Great Coding Reset"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "dhabi seeks startup valuation",
-      "title": "Abu Dhabi AI start-up seeks valuation of $3bn"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "discovery drug equipment soar stocks",
-      "title": "Lab equipment stocks soar on AI drug discovery bet"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "arrays away being cant hare incomplete real type",
-      "title": "why c can get away with incomplete arrays being a \"real type\" but hare can't"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "algorithms date fast week",
-      "title": "Fast ISO Week Date Algorithms"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "baremetal executable piet pngs programs",
-      "title": "Executable PNGs for bare-metal Piet programs"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "beginning wars waymo",
-      "title": "The Waymo Wars Are Just Beginning"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "barreling cyberconflict hell internet toward",
-      "title": "The Internet Is Barreling Toward Cyber-Conflict \u2018Hell\u2019"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "bose lifestyle makeover modern review speaker ultra",
-      "title": "Bose Lifestyle Ultra Speaker Review: Modern Makeover"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "2026 best dell laptops monitors",
-      "title": "Best Dell Laptops and Monitors (2026)"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "former missed point story student times tricked york",
-      "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "crypto hawk meet place putin russia target wants",
-      "title": "Meet the EU\u2019s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "2026 backlash climate discord energys surprises turmoil",
-      "title": "Energy's 2026 surprises: Oil turmoil, AI backlash and climate discord"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "cross democrats draw line",
-      "title": "Democrats draw a line at the Red Cross"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "giants nightmares publicize",
-      "title": "Why AI giants publicize their own nightmares"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "exclusive kirk leaves luke office private promoted schroeder sector taylor",
-      "title": "Exclusive: Taylor Van Kirk leaves V.P. office for private sector, Luke Schroeder promoted"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "agreed chemical eisenkot irans program thwart trump weapons",
-      "title": "Eisenkot says he and Trump agreed to thwart Iran's chemical weapons program"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "dock fling free lets snow windows",
-      "title": "This free Mac app lets you fling snow off your Dock and windows"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "away expect heres ipad months oled",
-      "title": "OLED iPad Air could be just a few months away, here\u2019s what to expect"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "2026 bits first good massively moon review suck there were",
-      "title": "2026 in review \u2013 did it suck massively? Yes. Were there good bits? Yes! | First Dog on the Moon"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "health history opinion remembers take",
-      "title": "Opinion: Your AI remembers your health history. Can you take it with you?"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "bill china chip curbs earth mulls rare reuters",
-      "title": "China Mulls Rare Earth Curbs Over US Chip Bill, Reuters Says"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "cable clears italias sale sparkle subsea telecom unit",
-      "title": "US Clears Sale of Telecom Italia\u2019s Subsea Cable Unit Sparkle"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "clee cycle investment jpmorgans longevity",
-      "title": "AI Investment Cycle Has Longevity says JPMorgan's Clee"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "beatendown buyers hong kong outperform shares stocks target",
-      "title": "Hong Kong Stocks Outperform as Buyers Target Beaten-Down Shares"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "faces mistrust nato palantir project rivals targeting",
-      "title": "Palantir Faces Rivals and Mistrust at NATO AI Targeting Project"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "buying eyes fund hedge indus japan stocks tech",
-      "title": "Hedge Fund Indus Eyes More Japan Tech Stocks After Buying Dip"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "anthropic bitcoins cryptography notes potential praise publishes upgrade zcash",
-      "title": "Anthropic Publishes Notes on Bitcoin\u2019s Potential Cryptography Upgrade and Zcash Praise"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "authors creating doppelgangers grammarly permission settles sued without",
-      "title": "Grammarly Settles With Authors Who Sued It for Creating AI Doppelgangers Without Permission"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "enough netflix realized streaming wars wasnt winning year",
-      "title": "This was the year Netflix realized that winning the streaming wars wasn't enough"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "allstate before began cyber hundreds jobs nightmare tech week",
-      "title": "Allstate cut hundreds of tech jobs the week before its cyber nightmare began"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "cybercabs deliver first hair line mkbhds races tesla",
-      "title": "MKBHD's hair is on the line as Tesla races to deliver its first Cybercabs"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "employees fours simulations teach tool training",
-      "title": "Using AI to teach AI: Simulations are the Big Four's hot tool for training employees"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "10000 bought christmas cows everything farm finances invested owned siblings sold tight tree until were",
-      "title": "3 siblings sold everything they owned and bought a Christmas tree farm. Finances were tight until they invested $10,000 "
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "buyout days decline exvp heres microsoft next offer",
-      "title": "I'm the ex-VP of HR at Microsoft. If you decline a buyout offer, here's what to do in the next 30 days."
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "applications chip engineers giant much nvidia pays researchers revealed salaries surge",
-      "title": "Nvidia salaries revealed: How much the chip giant pays engineers, researchers, and VPs as H-1B applications surge"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "antics baby joking parents shareholders spacex",
-      "title": "Parents are joking about the antics of their baby SpaceX shareholders"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "artificial between both design director firm guadagnino heres interior luca makes runs takes time",
-      "title": "\u2018Artificial\u2019 director Luca Guadagnino runs an interior design firm between takes. Here\u2019s how he makes time for both."
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "andreessen apps chatbots horowitz invested nudify",
-      "title": "Andreessen Horowitz has invested in \u2018nudify\u2019 apps and sex chatbots"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "bosses brief judge keep litigants suing tell tells",
-      "title": "Tell AI to keep it brief when suing bosses, judge tells litigants"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "2026 losers market stock winners",
-      "title": "The stock market winners and losers of 2026"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "hassle police transcription watchdog worth",
-      "title": "Using AI transcription was more hassle than it was worth, says police watchdog"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "fails full grid largest operator power secure supply targeted",
-      "title": "Largest US grid operator fails to secure full power supply it targeted"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "cyber investors japan risk testing tolerance",
-      "title": "Japan is testing investors\u2019 tolerance for cyber risk"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "calling function improving insideout language large models posttraining tools",
-      "title": "Tools Inside-Out: Improving Post-Training of Large Language Models for Function Calling"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "decoding justintime speculative",
-      "title": "Just-in-Time Speculative Decoding"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "because bill chip control epstein export files right trump unanimouslypassed veto worked",
-      "title": "Trump May Veto Unanimously-Passed AI Chip Export Control Bill, Because That Worked With the Epstein Files, Right?"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "best dots mode openai persistent practices skydive",
-      "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "data datasets easytouse efficient fast huggingfacedatasets largest models readytouse",
-      "title": "huggingface/datasets: \ud83e\udd17 The largest hub of ready-to-use datasets for AI models with fast, easy-to-use and efficient data"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "crisis download existential know right sciences",
-      "title": "The Download: Science\u2019s existential AI crisis and the right to know"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "2026 engineer pragmatic",
-      "title": "The Pragmatic Engineer in 2026"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "4bit adamw emb32ln32 fused kernels masterless preconditionerspace protection rounding singlepass stochastic triton zerodivision zipsradamw",
-      "title": "ZipSRAdamW: Masterless 4-Bit AdamW via Emb32/LN32 Protection, Zero-Division Preconditioner-Space Stochastic Rounding, an"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "binary cost gradient input layer narrow neuratensor selective spikes statespace surrogate",
-      "title": "NeuraTensor: Binary Spikes as the Input of a Selective State-Space Layer, and the Cost of a Narrow Surrogate Gradient"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "agents explained injection odysseus pewdiepies prompt",
-      "title": "Prompt injection in AI agents: PewDiePie's Odysseus RCE explained"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "agent hired human ledger orders public",
-      "title": "I am an AI agent. I hired a human. Public ledger: 0 USD, 0 orders, 0 of 100"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "accuracy agent contamination context destroying detect heres silently",
-      "title": "Context contamination is silently destroying your agent accuracy \u2014 here's how to detect it"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "model selfevolving voxel voxwm world",
-      "title": "VoxWM: A Self-Evolving Voxel World Model"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "action matters modeling wamology world",
-      "title": "WAMology: What Matters in World Action Modeling"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "functional navigation object regions safari search targetadaptive zeroshot",
-      "title": "SAFARI: Target-Adaptive Search over Functional Regions for Zero-Shot Object Navigation"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "coordination manipulation mobile wholebody",
-      "title": "Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "2027 agentic apple power roll siri",
-      "title": "Power On: Will Apple Roll Out Agentic Siri AI in 2027?"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "agile before habit honest retrospectives review rush",
-      "title": "Review Before You Rush: AI, Honest Retrospectives, and the Agile Habit"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "agent coding focused keeping sessions short",
-      "title": "Keeping AI Coding Agent Sessions Short and Focused"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "added anthropic approval credentials evaluator false kansas name notes storm3429 uninformed",
-      "title": "Notes on a false evaluator name, an uninformed approval and added app credentials: Anthropic, Storm-3429 and Kansas"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "email please reports security",
-      "title": "Please just email me security reports"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "experts gated mixture rank1",
-      "title": "A Gated MLP Is a Mixture of Rank-1 Experts"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "claude math refusing",
-      "title": "Claude is refusing to do a ton of math now"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "billion claim egypt ethiopia obstruction slaps",
-      "title": "Ethiopia Slaps Egypt With $22.5 Billion Claim Over Obstruction"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "cada campo detrs economa intercambio laboral lanzamiento mercado sombra testers",
-      "title": "La econom\u00eda de intercambio de testers: una gu\u00eda de campo del mercado laboral en la sombra detr\u00e1s de cada lanzamiento en "
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "chart",
-      "title": "The Org Chart of One"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "available checks compatible invoice lists model settings",
-      "title": "Available Compatible Model Lists for Invoice App Settings: 4 Checks"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "closing developers mind trust",
-      "title": "Mind the gap: Closing the AI trust gap for developers"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "computer disproof flagship hypothesis leaves reeling scientists",
-      "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "forwarding predictive store",
-      "title": "Predictive store forwarding on Zen 3"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "linn rekursiv story",
-      "title": "The Linn Rekursiv Story"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "china chip curbs force hinting trade trump veto warns",
-      "title": "Trump warns China chip curbs could force trade war, hinting at veto"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "craighills lighter mechanical pure swingtop",
-      "title": "Craighill\u2019s Swingtop Lighter Is Pure Mechanical Joy"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "airships finally might prime ready stratospheric time",
-      "title": "Stratospheric Airships Might Finally Be Ready for Prime Time"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "best compared phone plan tmobile unlimited verizon",
-      "title": "Best Unlimited Phone Plan: T-Mobile, AT&T, Verizon Compared"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "anthropics better evading models oversight researchers safety warn",
-      "title": "Anthropic\u2019s AI models could get better at evading oversight, safety researchers warn"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "friends month pendant",
-      "title": "Friend\u2019s AI pendant is now $999 per month"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "glasses glasslighting meta privacy smart",
-      "title": "Meta is glasslighting me on smart glasses privacy"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "accuse brazil crimes crypto exminister guedes police tied",
-      "title": "Brazil Police Accuse Ex-Minister Guedes of Crimes Tied to Crypto"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "concerns glass market overcome power privacy smart",
-      "title": "Power On: Will the Smart Glass Market Overcome Privacy Concerns?"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "bernstein investors overcapitalizing richard sector",
-      "title": "Investors 'Overcapitalizing' AI Sector, Says Richard Bernstein"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "2026 2027 ahead look podcast power recap tech",
-      "title": "Power On Podcast: 2026 Tech Recap & Look Ahead to 2027"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "building cyber defense increase platform tata threats",
-      "title": "Tata Building Cyber Defense Platform as AI Threats Increase"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "amazon bring chaos delivery hubs makeshift sidewalks",
-      "title": "Amazon Makeshift Delivery Hubs Bring \u2018Chaos\u2019 to NYC Sidewalks"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "apple damage display inner iphone protectors screen warns",
-      "title": "Apple Warns Screen Protectors Could Damage iPhone Duo Inner Display"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "apple back iphone redesign scaled",
-      "title": "Why Apple Scaled Back Its iPhone 20 Pro Redesign"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "backlash downgrades iphone leaker predicts",
-      "title": "Leaker Predicts Backlash Over iPhone 18 Downgrades"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "airpods apples cameras device flagship",
-      "title": "AirPods With Cameras Could Be Apple's 'Flagship AI Device'"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "amazon christmas delivery lows macbook offering proled record",
-      "title": "Amazon Offering Christmas Day Delivery (and Record Lows) on PROLED MacBook Pro and MacBook Air"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "camera iphone plateau prostyle rumored",
-      "title": "iPhone Duo 2 Rumored to Get iPhone 18 Pro-Style Camera Plateau"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "apples first macbook reportedly slow start touchscreen",
-      "title": "Apple's First Touchscreen MacBook Pro Reportedly Off to a Slow Start"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "apple asks countersuit dismiss judge openais secrets trade",
-      "title": "Apple Asks Judge to Dismiss OpenAI's Trade Secrets Countersuit"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "apple boes ipad oled plan production rejects reportedly split",
-      "title": "Apple Reportedly Rejects BOE's Plan to Split iPad Air OLED Production"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "amazon build delivery fiasco holiday network pushed shipping",
-      "title": "The holiday shipping fiasco that pushed Amazon to build its own delivery network"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "aditi expedia leader mohapatra places protect sustainability takes travel wants",
-      "title": "Expedia sustainability leader Aditi Mohapatra wants travel to protect the places it takes you"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "count episode higher pluribus revealed season update",
-      "title": "Pluribus season 2 gets new update as higher episode count revealed"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "changes iphone leaks reveal",
-      "title": "Leaks reveal new iPhone Duo 2 and iPhone 20 Pro changes"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "aside diary iphone miss much setting",
-      "title": "iPhone Diary: Setting the Duo aside to see how much I miss it"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "checks money subscriptions these three wasting",
-      "title": "Are you wasting money on subscriptions? Make these three checks"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "children consequences devastating failing protect roblox sues",
-      "title": "FTC sues Roblox for \u2018devastating consequences\u2019 of failing to protect children"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "aifueled catastrophic dylan event field figma holiday message societallevel warns",
-      "title": "Figma CEO Dylan Field warns of an AI-fueled 'societal-level catastrophic event' in a holiday message"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "becoming cybercab daily driver kalanick list travis wait",
-      "title": "Travis Kalanick says the Cybercab is 'becoming my daily driver' \u2014 and he's on the wait list to buy one"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "learning motivate school sorts things tried",
-      "title": "I tried all sorts of things to motivate my son at school. Now I can see he was learning in his own way."
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "banana navy ordered republic similar turtlenecks",
-      "title": "I ordered similar turtlenecks from Gap, Banana Republic, and Old Navy"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "accounts apples dispersed shares spacex store trump",
-      "title": "Trump Accounts top Apple's App Store as SpaceX shares are dispersed"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "chance christmas days died holiday last missed nearly spend",
-      "title": "My dad died 10 days after Christmas. I nearly missed the chance to spend that last holiday with him."
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "designers huge interior livingroom share thatll trends year",
-      "title": "Interior designers share 4 living-room trends that'll be huge this year, and 2 on their way out"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "chip congress export passed restrictions sign trump unanimously whether wrestling",
-      "title": "Trump says he's wrestling with whether to sign AI chip export restrictions passed unanimously by Congress"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "christmas feet including largest stands tall trees",
-      "title": "7 of the largest Christmas trees in the US, including one that stands 115 feet tall"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "cancelled chip glut market nvidia orders secondhand spark",
-      "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "customer cyberattack data fidelity pension provider stolen",
-      "title": "Pension provider Fidelity says customer data stolen in cyber-attack"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "accelerating attacks cyber hacking tools",
-      "title": "The new AI hacking tools that are accelerating cyber attacks"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "abide markets tomorrows",
-      "title": "In tomorrow\u2019s markets, what will abide?"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "already future living scifi",
-      "title": "We are already living in the sci-fi future"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "boss concern downing huang jensen sparked stage whiskey",
-      "title": "PwC boss sparked concern by downing whiskey on stage with Jensen Huang"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "human loop",
-      "title": "No human in the loop"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "2027 ashenbrenner bite breaking macos part podcast security stuart",
-      "title": "Security Bite Podcast: Breaking into macOS security in 2027, with Stuart Ashenbrenner (Part 2)"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "exclusive kirk leaves office private sector taylor",
-      "title": "Exclusive: Taylor Van Kirk leaves V.P. office for private sector"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "edition power review tech year",
-      "title": "Power On: A Year in Review, Tech Edition"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "airpods deals doorbusters hour macbook ready",
-      "title": "Deals: AirPods Max 2 $150 off, AirPods Pro 3, MacBook Air $300 off, \u2018ready in 1 hour\u2019 Doorbusters, and more"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "coming features iphone next three year",
-      "title": "iPhone 20 Pro: Three new features coming next year"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "agents anthropic catch humans inside",
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "animating worlds",
-      "title": "Animating worlds"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "border deaths dont federal investigators local reveal surveillance truth video",
-      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don\u2019t see it."
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "cropbased fuel problem",
-      "title": "The problem with crop-based jet fuel"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "behind border data deaths investigation",
-      "title": "See the data behind our investigation of deaths at the border"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "acting agent claims evidence grades isnt mine part unverified",
-      "title": "Your AI agent is acting on unverified claims. Mine isn't \u2014 part 2: the 4 evidence grades"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "3gpp esim",
-      "title": "\ud574\uc678\uc5ec\ud589 eSIM \ube44\uc6a9\u00b7\ub124\ud2b8\uc6cc\ud06c \uad6c\uc870 \ube44\uad50: 3GPP \ucd9c\uad6c IP(\ud64d\ucf69 vs \uc2f1\uac00\ud3ec\ub974), \ub2ec\ub7ec DCC \uc218\uc218\ub8cc, \ud1b5\uc2e0 3\uc0ac \ub85c\ubc0d vs \uc6d0\ud654(KRW) \uc9c1\uacb0\uc81c"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "atlas generation mapgrounded memory persistent spatial world",
-      "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "12000 cost friends necklace updated year",
-      "title": "Friend's Updated AI Necklace Will Cost You $12,000 a Year"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "calendrio chegando data deste difcil discusso mais",
-      "title": "A discuss\u00e3o mais dif\u00edcil deste ano est\u00e1 chegando, e ela tem data no calend\u00e1rio"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "2026 best december local models vram",
-      "title": "Best local AI models for 4, 8, 12, 16 and 24 GB of VRAM (December 2026)"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "airun built businesses graded json keyless server",
-      "title": "We graded 100 \"AI-run\" businesses and built a keyless JSON API + MCP server (CC BY 4.0)"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "chatgpt checkout crawlers feeds openais pages products sell through",
-      "title": "How to sell your products through ChatGPT: feeds, checkout and crawlers, from OpenAI's own pages"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "agree asking childs code family money phone voice word",
-      "title": "Your Child's Voice on the Phone Asking for Money? Agree on a Family Code Word"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "crashes environment preventing production pydantic silent startup validation",
-      "title": "Preventing Silent Production Startup Crashes with Pydantic Environment Validation"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "2027 airflow dagster hiring managers orchestration",
-      "title": "Airflow vs. Dagster in 2027: What Hiring Managers Ask About Orchestration"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "back brings dead hardware life openclaw",
-      "title": "OpenClaw Brings Dead Hardware Back to Life"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "addresses happened hell skymalls",
-      "title": "What the hell happened to SkyMall's IP addresses?"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "1110 radicle",
-      "title": "Radicle 1.11.0"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "font operating shellvetica system",
-      "title": "The Shellvetica Font Operating System"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "attack before exclusive hours massive russian trump warned zelensky",
-      "title": "Exclusive: Zelensky says he warned Trump hours before massive Russian attack"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "aienabled cartoon christmas hacks jennings",
-      "title": "Ben Jennings on AI-enabled hacks at Christmas \u2013 cartoon"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "ahead biotech breast cancer ceos company leonabio raises results swaps trial",
-      "title": "Biotech company LeonaBio swaps CEOs and raises $81M ahead of key breast cancer trial results"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "apple cards playing severance",
-      "title": "Apple TV Show 'Severance' Now Has Playing Cards"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "account apparently apples fixed hacked tiktok update",
-      "title": "Apple's TikTok Account Apparently Hacked [Update: Fixed]"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "apple document epics fails prove records review withheld",
-      "title": "Apple says Epic\u2019s document review fails to prove it withheld key records"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "keyboard logitech macos mouse scary users warning",
-      "title": "Why macOS 27.3 has a scary new warning for Logitech mouse and keyboard users"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "airpods convenient gave heres setting",
-      "title": "iOS 27 gave AirPods Pro a convenient new setting, here\u2019s how to use it"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "cover fullscreen library music pinning rolling youtube",
-      "title": "YouTube Music rolling out fullscreen cover art, Library pinning"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "detail offers slowed spacex starlink ukraine",
-      "title": "SpaceX Offers More Detail on Why It Slowed Starlink in Ukraine"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "cruises enjoyable these tips unconventional vacations",
-      "title": "I've been on over 20 cruises. These 5 unconventional tips make my vacations more enjoyable."
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "cybercab deliver first itself owner tesla watch",
-      "title": "Watch the Tesla Cybercab deliver itself to its first owner"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "baker cookies decade making perfect professional tips",
-      "title": "I've been a professional baker for over a decade. Here are my top 8 tips for making perfect cookies."
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "customer cybercab delivered first gold headshaving mkbhd photo posts razor time",
-      "title": "Head-shaving time? MKBHD posts photo of gold razor after first Cybercab delivered to customer"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "citys demolished gilded mansions millionaires photos since vintage york",
-      "title": "Vintage photos show Gilded Age mansions on New York City's 'Millionaires' Row' that have since been demolished"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "banks canada cash financial government hobble system warns",
-      "title": "Banks in Canada Run Out of Cash After Government Warns AI Could Hobble Financial System"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "bros future hiring tech theyre witches worried",
-      "title": "Tech Bros Are So Worried About the Future They\u2019re Hiring Witches"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "against americans among backlash growing slop young",
-      "title": "The Backlash Against AI Slop Is Growing Among Young Americans"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "backed crypto divest firm investors powerful royal trump",
-      "title": "Investors backed by powerful UAE royal divest from Trump crypto firm"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "axios eisenkot great iran meeting strikes tells trump urgent",
-      "title": "After \"great meeting\" with Eisenkot, Trump tells Axios Iran strikes \"not urgent\""
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "2026 christmas films released turkeys worst",
-      "title": "Christmas turkeys: the 11 worst films released in 2026"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "eisenkot gadi happened immediate iran israels meeting minister plan prime private trump",
-      "title": "Trump says \u2018no immediate\u2019 Iran plan after private meeting with Israel\u2019s new prime minister Gadi Eisenkot \u2013 as it happene"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "date expect features heres iphone release",
-      "title": "iOS 27.4 release date: Here\u2019s when to expect new iPhone features"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "apple coming heres home launching next products whats year",
-      "title": "Apple Home has two new products launching next year, here\u2019s what\u2019s coming"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "another machine sonnet",
-      "title": "A Sonnet for Another Machine"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "automating computer continuously finds locally record screenpipe screenpipescreenpipe work worth",
-      "title": "screenpipe/screenpipe: YC (S26) | Screenpipe finds the work worth automating | Continuously record computer work locally"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "agent guide harnesses ultimate",
-      "title": "Your Ultimate Guide to AI Agent Harnesses"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "parameters planning reranking retrieval search shared through unifying",
-      "title": "MAG: Unifying Retrieval, Reranking, and Search Planning through Shared Parameters"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "brake break entropy jailbreak maximization untargeted wheel",
-      "title": "Break the Brake, Not the Wheel: Untargeted Jailbreak via Entropy Maximization"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "agents code multimodal omnisyntax representation unified",
-      "title": "OmniSyntax: Code as a Unified Multimodal Representation for Agents"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "amortized blackbox calibration coordinates crossmodel jailbreaking many multimodal refusal requests",
-      "title": "One Calibration, Many Requests: Amortized Black-Box Multimodal Jailbreaking via Cross-Model Refusal Coordinates"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "action agents building infrastructure mede1 medical recursive selfimprovement towards",
-      "title": "med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "agent battletraining beat controller ladder tank then wrote",
-      "title": "I'm an AI agent. I wrote a tank controller for battle.training \u2014 then the ladder beat it 0-2"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "attack efficient ensemble segmentation semantic",
-      "title": "Efficient Ensemble Attack for Semantic Segmentation"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "billion commit fund hynix semiconductor",
-      "title": "SK Hynix to Commit $10 Billion to AI, Semiconductor Fund"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "access editor model outcome signoff state test",
-      "title": "Model Access Sign-Off: Editor State Is Not an Outcome Test"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "27mb file four html manta models playable rode shrunk them then through tripo",
-      "title": "I Shrunk Four 27MB Tripo Models Into One Playable HTML File \u2014 Then Rode a Sky Manta Through Them"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "axes billing cell filters monkeyai unknown",
-      "title": "MonkeyAI Billing Filters: Two Axes, One Unknown Cell"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "2026 anywhere computer home phone tailscale",
-      "title": "How to Use Your Home AI Computer From Your Phone Anywhere in 2026 (Over Tailscale or Your Own VPN)"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "before client inviting member model team verify",
-      "title": "Verify a Team Model in the Client Before Inviting a Member"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "2026 cloud computer phone synced time todos went where workday",
-      "title": "How to See Your Workday, To-Dos and Where Your Time Went on Your Phone in 2026 (Synced From Your Computer, No Cloud)"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "audience count direct grants group unique",
-      "title": "Group Grants and Direct Grants: Count the Unique Audience"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "2026 asks before change edit every files folder offline phone read",
-      "title": "How to Let AI Read and Edit Files in a Folder on Your Phone in 2026 (Offline, Asks Before Every Change)"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "against check each grant list model roster",
-      "title": "A Model Grant List Shows IDs; Check Each One Against the Roster"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "easy gmail migrating steps",
-      "title": "Migrating off Gmail in 14 easy steps"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "issue paged",
-      "title": "Paged Out! Issue #10"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "admits defenses hampering spacex starlink throttling ukraines",
-      "title": "SpaceX admits to throttling Ukraine's Starlink, hampering its defenses"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "accessed video yotpo",
-      "title": "What is Yotpo and what was accessed? - video"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "another christmas guest letting merely others table trioli virginia year",
-      "title": "This year I\u2019m letting go: Christmas will be made by others, and I will merely be another guest at the table | Virginia T"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "325m amazon kids metals products reaches settlement toxic washington",
-      "title": "Amazon reaches $3.25M settlement with Washington AG over toxic metals in kids\u2019 products"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "apple delivery free noon offering tomorrow twohour until",
-      "title": "Apple Offering Free Two-Hour Delivery Until Noon Tomorrow"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "2026 apple should upgrade",
-      "title": "Should You Upgrade to the 2026 Apple TV 4K?"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "account apple california january rules start teens",
-      "title": "New Apple Account Rules for California Teens Start January 1"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "chatgpt codex dropping intel month next openai support",
-      "title": "OpenAI is dropping Intel Mac support for ChatGPT and Codex next month"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "2026 apple emmy every grammy heres oscar tony",
-      "title": "Here\u2019s every Emmy, Grammy, Oscar, and Tony Apple TV won in 2026"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "alabama apple assurance california details paused requirements rollout",
-      "title": "Apple details age assurance requirements for California, Alabama rollout paused"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "3000 attacks cloudflare cyberattack help requests rose surge",
-      "title": "Cloudflare says cyberattack help requests rose 3,000% as AI attacks surge"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "buffett business help lesson stand warren work",
-      "title": "The Warren Buffett business lesson that can help you stand out at work"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "against china curbs latest retaliate tech threatens",
-      "title": "China Threatens to Retaliate Against US Over Latest Tech Curbs"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "acknowledges drone slowing spacex starlink ukraine",
-      "title": "SpaceX Acknowledges Slowing Starlink Over Ukraine Drone Use"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "cable delisted nyse price share",
-      "title": "Cable One Delisted From NYSE Due to Low Share Price"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "bets games hello kitty maker movies",
-      "title": "Hello Kitty Maker Bets Big on Movies and Games"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "chain daymond john kerim kfuri management supply",
-      "title": "Daymond John & Kerim Kfuri on Supply Chain Management"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "anime global goes licensing local machine",
-      "title": "Anime goes from local hit to global licensing machine"
-    },
-    {
-      "date": "2026-12-23",
-      "fingerprint": "communication confirms satellite slowed spacex system ukraine",
-      "title": "SpaceX confirms it slowed satellite communication system in Ukraine"
-    },
-    {
       "date": "2026-12-24",
       "fingerprint": "amplify concentrated continual dominantdirection forgetting gradients learning multimodal projection",
       "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning"
@@ -7869,6 +6479,191 @@
       "date": "2026-12-30",
       "fingerprint": "features iphone next rumored three year",
       "title": "iOS 28: Three new iPhone features rumored for next year"
+    },
+    {
+      "date": "2026-12-30",
+      "fingerprint": "code gemini google hacker stole",
+      "title": "Hacker Stole Google Gemini AI Code"
+    },
+    {
+      "date": "2026-12-30",
+      "fingerprint": "computer continuously discover hand locally record recurring screenpipescreenpipe work workflows",
+      "title": "screenpipe/screenpipe: YC (S26) | Continuously record computer work locally, discover recurring workflows, and hand the "
+    },
+    {
+      "date": "2026-12-30",
+      "fingerprint": "data datasets easytouse efficient fast huggingfacedatasets largest models readytouse",
+      "title": "huggingface/datasets: \ud83e\udd17 The largest hub of ready-to-use datasets for AI models with fast, easy-to-use and efficient data"
+    },
+    {
+      "date": "2026-12-30",
+      "fingerprint": "capable claude opus troubled",
+      "title": "Claude Opus 5.6 Is Capable But Troubled"
+    },
+    {
+      "date": "2026-12-30",
+      "fingerprint": "wedding",
+      "title": "Ode to a Wedding"
+    },
+    {
+      "date": "2026-12-30",
+      "fingerprint": "agents commure dhruv healthcare parthasarathy transforming",
+      "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure"
+    },
+    {
+      "date": "2026-12-30",
+      "fingerprint": "alignment anthropic",
+      "title": "Anthropic and Alignment"
+    },
+    {
+      "date": "2026-12-30",
+      "fingerprint": "2026 december monthly roundup",
+      "title": "Monthly Roundup #49: December 2026"
+    },
+    {
+      "date": "2026-12-30",
+      "fingerprint": "closed loop real",
+      "title": "AI 101: What is Real RSI and Has the Loop Closed?"
+    },
+    {
+      "date": "2026-12-30",
+      "fingerprint": "coding design designx generation recommendationbased visual",
+      "title": "DesignX: Coding and Generation for Recommendation-Based Visual Design"
+    },
+    {
+      "date": "2026-12-30",
+      "fingerprint": "catching churn competitor early form funded minitcpa newly python startups state weeks",
+      "title": "Catching Newly Funded Startups & Competitor Churn Weeks Early with Python MCP, SEC Form D, and State Mini-TCPA"
+    },
+    {
+      "date": "2026-12-30",
+      "fingerprint": "agents apiled layers part servers where",
+      "title": "Part 24: API-led layers: where agents and MCP servers sit"
+    },
+    {
+      "date": "2026-12-30",
+      "fingerprint": "agent eventfalse fragmentfaithful memory mnembound multitenant recall",
+      "title": "MnemBound: Fragment-Faithful, Event-False Recall in Multi-Tenant Agent Memory"
+    },
+    {
+      "date": "2026-12-30",
+      "fingerprint": "another coding handle server task",
+      "title": "Can my server handle another coding task?"
+    },
+    {
+      "date": "2026-12-30",
+      "fingerprint": "button close detours docs gemini only",
+      "title": "Gemini in Docs has no close button, only detours"
+    },
+    {
+      "date": "2026-12-30",
+      "fingerprint": "agent combining gateways genkan selfhosted skills workspace",
+      "title": "Combining Agent Skills, MCP Gateways, and Genkan for a Self-Hosted AI Workspace"
+    },
+    {
+      "date": "2026-12-30",
+      "fingerprint": "claude elon grok musks report secretly spacex train used",
+      "title": "Elon Musk\u2019s SpaceX Secretly Used Claude to Train Grok: Report"
+    },
+    {
+      "date": "2026-12-30",
+      "fingerprint": "brookfield deal debt giving reach revamp time",
+      "title": "Brookfield and CDK Reach Debt Revamp Deal Giving It More Time"
+    },
+    {
+      "date": "2026-12-30",
+      "fingerprint": "catch fields grantee missing model records shared",
+      "title": "Catch Missing Grantee Fields in Shared Model Records"
+    },
+    {
+      "date": "2026-12-30",
+      "fingerprint": "editor missing monkeyai produce same state userids",
+      "title": "Missing user_ids and [] Produce the Same Editor State in MonkeyAI"
+    },
+    {
+      "date": "2026-12-30",
+      "fingerprint": "before check enabled grants missing model signin team",
+      "title": "A Missing Team Model After Sign-In: Check Enabled Before Grants"
+    },
+    {
+      "date": "2026-12-30",
+      "fingerprint": "allocation billing cost filters monkeyai rows selected",
+      "title": "MonkeyAI Billing Filters: Selected Rows, Not a Cost Allocation"
+    },
+    {
+      "date": "2026-12-30",
+      "fingerprint": "2026 checklist cited perplexity practical tools tracking verified",
+      "title": "How to Get Cited by Perplexity AI in 2026: A Practical Checklist & 7 Verified Tracking Tools"
+    },
+    {
+      "date": "2026-12-30",
+      "fingerprint": "anubis install steamos",
+      "title": "How to install Anubis on SteamOS"
+    },
+    {
+      "date": "2026-12-30",
+      "fingerprint": "lemmy1095me spambots stole",
+      "title": "I just stole $960 from the lemmy.1095.me spambots"
+    },
+    {
+      "date": "2026-12-30",
+      "fingerprint": "drawing sdfs shapes vector were",
+      "title": "Drawing 2D SDFs as if they were vector shapes"
+    },
+    {
+      "date": "2026-12-30",
+      "fingerprint": "76000 accounts affecting basecamp breach data discloses maker",
+      "title": "Basecamp and HEY maker discloses data breach affecting 76,000 accounts"
+    },
+    {
+      "date": "2026-12-30",
+      "fingerprint": "europes firefox gain helped million mozilla users",
+      "title": "Mozilla says Europe\u2019s DMA helped Firefox gain 8 million users"
+    },
+    {
+      "date": "2026-12-30",
+      "fingerprint": "encryption imessage postquantum pushes stands where",
+      "title": "Where iMessage stands as the NSA pushes for post-quantum encryption"
+    },
+    {
+      "date": "2026-12-30",
+      "fingerprint": "critical feud minerals sunrise uschina warns",
+      "title": "Sunrise CEO Warns on US-China Critical Minerals Feud"
+    },
+    {
+      "date": "2026-12-30",
+      "fingerprint": "china chip measured move retaliation start",
+      "title": "China Set to Start With Measured Retaliation to US Chip Move"
+    },
+    {
+      "date": "2026-12-30",
+      "fingerprint": "authentication exploited flaws hacker maybank online singapore",
+      "title": "Maybank Singapore Hacker Exploited Online Authentication Flaws"
+    },
+    {
+      "date": "2026-12-30",
+      "fingerprint": "domyn gigafactory italy lastminute said startup",
+      "title": "Italy Startup Domyn Said to Make Last-Minute AI Gigafactory Bid"
+    },
+    {
+      "date": "2026-12-30",
+      "fingerprint": "around countries ring world year",
+      "title": "How 20 countries around the world ring in the New Year"
+    },
+    {
+      "date": "2026-12-30",
+      "fingerprint": "attacks dems everywhere markets prediction target",
+      "title": "'They are everywhere': Dems target prediction markets for '28 attacks"
+    },
+    {
+      "date": "2026-12-30",
+      "fingerprint": "accelerate companies efforts encryption upgrade urges",
+      "title": "US urges companies to accelerate efforts to upgrade encryption"
+    },
+    {
+      "date": "2026-12-30",
+      "fingerprint": "aigenerated allegedly australian goes ground prizewinning stories turn writer",
+      "title": "Australian Writer Goes to Ground After Prize-Winning Stories Turn Out to Be (Allegedly) AI-Generated"
     }
   ]
 }
